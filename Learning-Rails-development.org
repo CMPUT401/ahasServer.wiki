@@ -31,3 +31,5 @@
 [[http://api.rubyonrails.org/][Rails]]
 
 [[http://getbootstrap.com/css/][Bootstrap]]
+
+[[http://api.jquery.com/][jQuery]]
