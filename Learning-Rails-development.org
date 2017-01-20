@@ -13,3 +13,9 @@ https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm
 ** Mac OS
 
 https://gorails.com/setup/osx/10.12-sierra
+
+* Tutorials
+
+** Ruby on Rails tutorial
+ Recommended reading: Chapter 1, 3-8 and the rest as needed.
+https://www.railstutorial.org/book/beginning
