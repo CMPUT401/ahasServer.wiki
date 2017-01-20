@@ -20,6 +20,9 @@ When setting up Ruby please remember to install version 2.4.0.
 
 [[https://postgresapp.com/]]
 
+** Windows
+[[http://www.postgresqltutorial.com/install-postgresql/]]
+
 * Editors
 ** Eclipse 
 [[http://www.eclipse.org/neon/]]
