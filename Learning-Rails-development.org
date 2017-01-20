@@ -24,7 +24,11 @@ Just add the 'Dynamic Languages Toolkit' at startup
 Ask Mack if you want help setting this up. It's just a connection between Vim/Emacs and a local server running Eclipse that allows you the nice parts of an IDE with the control of a text editor
 
 ** RubyMine
-From the makers of AndroidStudio... if 
+[[https://www.jetbrains.com/ruby/]]
+From the makers of AndroidStudio... This is the most popular Ruby IDE apparently (according to the internet)
+
+** Else
+I'm certain there are plugins to go with your favorite text editor. So if you need help, let somebody know
 * Tutorials
 
 ** Quick Intro to Ruby
