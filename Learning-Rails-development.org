@@ -26,4 +26,8 @@
 
 * Reference Docs
 
-[[Boot][http://getbootstrap.com/css/]]
+[[http://ruby-doc.org/core-2.4.0/][Ruby]]
+
+[[http://api.rubyonrails.org/][Rails]]
+
+[[http://getbootstrap.com/css/][Bootstrap]]
