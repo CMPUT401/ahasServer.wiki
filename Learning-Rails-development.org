@@ -14,6 +14,17 @@ When setting up Ruby please remember to install version 2.4.0.
 
 [[https://gorails.com/setup/osx/10.12-sierra]]
 
+* Editors
+** Eclipse 
+[[http://www.eclipse.org/neon/]]
+Just add the 'Dynamic Languages Toolkit' at startup
+
+** Eclim
+[[http://eclim.org/]]
+Ask Mack if you want help setting this up. It's just a connection between Vim/Emacs and a local server running Eclipse that allows you the nice parts of an IDE with the control of a text editor
+
+** RubyMine
+From the makers of AndroidStudio... if 
 * Tutorials
 
 ** Quick Intro to Ruby
