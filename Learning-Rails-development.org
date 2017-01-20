@@ -9,3 +9,7 @@ https://gorails.com/setup/windows/10
 *** If you want to install natively to Windows
 
 https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm
+
+** Mac OS
+
+https://gorails.com/setup/osx/10.12-sierra
