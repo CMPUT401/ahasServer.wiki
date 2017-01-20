@@ -4,18 +4,22 @@
 
 *** If you want to run through Bash
 
-https://gorails.com/setup/windows/10
+[[https://gorails.com/setup/windows/10]]
 
 *** If you want to install natively to Windows
 
-https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm
+[[https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm]]
 
 ** Mac OS
 
-https://gorails.com/setup/osx/10.12-sierra
+[[https://gorails.com/setup/osx/10.12-sierra]]
 
 * Tutorials
 
+** Quick Intro to Ruby
+[[https://drive.google.com/a/ualberta.ca/file/d/0B-zLp8YclIw0S3RBV3VxdWpEb00/view?usp=sharing]]
+
 ** Ruby on Rails tutorial
  Recommended reading: Chapter 1, 3-8 and the rest as needed.
-https://www.railstutorial.org/book/beginning
+
+[[https://www.railstutorial.org/book/beginning]]
