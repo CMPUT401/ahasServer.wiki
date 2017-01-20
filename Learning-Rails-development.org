@@ -1,5 +1,5 @@
 * Setup
-
+When setting up Ruby please remember to install version 2.4.0.
 ** Windows
 
 *** If you want to run through Bash
