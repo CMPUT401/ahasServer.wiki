@@ -210,3 +210,14 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 30. I want to be able to view the medical history of the patient
    - Description/Details
      As a vet I want to be able to look over the medical history of the patient. This include, chief complaint or a list of problems, vital signs, allergies, and prescriptions.
+
+31. I want to be able to search for contact information of AHAS staff members.
+   - Description/Details
+     As a user, I want to be able to search for the contact information of Veterinarians, Volunteers, and Labs or Supply companies.
+
+32. I want to be able to search an inventory of AHAS supplies
+   - Description/Details
+     As a vet, I want to be able to search through AHAS' inventory for medications, pet food, medical supplies, or other.
+
+33. I want to be able to order new supplies
+   - As a user, I want to be able place an order for more product by being able to access supplier information
