@@ -10,177 +10,180 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
 1. Title: I want to be able to view client information
 
-Description/Details:
-After searching for the client, I can click on their name and have access to their information which include Names, phone number, address, email, and an alternative caregiver contact information.
+   - Description/Details:
+     After searching for the client, I can click on their name and have access to their information which include Names, phone number, address, email, and an alternative caregiver contact information.
 
-Title: I want to be able to search for a client
+2. Title: I want to be able to search for a client
 
-Description/Details:  I want to have a scroll able list of all the client's list and be able to scroll through them. As well as type in either their first and last name through a search bar and find them.
-(Not sure if this is needed ^)
+   - Description/Details:  
+     I want to have a scroll able list of all the client's list and be able to scroll through them. As well as type in either their first and last name through a search bar and find them.
+     (Not sure if this is needed ^)
 
-2. Title: I want to be able to view patient information
-
-- Description/Details:
-As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to add in the information that is missing.
+3. Title: I want to be able to view patient information
+   - Description/Details:
+     As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to add in the information that is missing.
 
 3. Title: I want to be able to view patient history
 
-- Description/Details:
-As a vet I will be signed into the system and I want to be able to view a patient’s complaint/problem list, allergies, and prescriptions and adverse reactions to prescriptions. 
+  - Description/Details:
+    As a vet I will be signed into the system and I want to be able to view a patient’s complaint/problem list, allergies, and prescriptions and adverse reactions to prescriptions. 
 
 4. Title: I want to be able to login with a username and password
 
-- Description/Details: I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
+  - Description/Details: 
+    I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
 
-Title: I want to be able to finalize a document after a certain amount of time
+5. Title: I want to be able to finalize a document after a certain amount of time
 
-- Description/Details: I want to be able to edit the document until certain time has elapsed. After that time has passed, any additional notes regarding previous events should be made as a new entry on the record.
+  - Description/Details: 
+    I want to be able to edit the document until certain time has elapsed. After that time has passed, any additional notes regarding previous events should be made as a new entry on the record.
 
 4. Title: I want to be able to record steps while treating an animal
 
-Description/Details:
+  - Description/Details:
 
 
 5. Title: I want to be able to add info without altering previous entries/I want to be able to add notes to an EMR after the finalization period has passed. 
 
-Description/Details:
+  - Description/Details:
 
 
 6. Title: I want to be able to login to the system and provide a password for the login.
 
-Description/Details:
+  - Description/Details:
 
 
 7. Title: I want to be able to view who made a change to the record.
 
-Description/Details:
+  - Description/Details:
 
 
 8. Title: I want to receive reminders about preventative care 
 
-Description/Details:
-Such preventative care such as vaccines and anti-parasitical medication
+  - Description/Details:
+    Such preventative care such as vaccines and anti-parasitical medication
 
 9. Title: I want to be able to view the vaccines required by each patient. 
 
-Description/Details:
+  - Description/Details:
 
 
 10. Title: I want to be able to record an animal receiving a vaccine and on which date. 
 
-Description/Details:
+  - Description/Details:
 
 
 11. Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight
 
-Description/Details:
+  - Description/Details:
 
 
 12. Title: I want to be able to enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
 
-Description/Details:
+  - Description/Details:
 
 
 13. Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
 
--Description/Details:
-As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
+  - Description/Details:
+    As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
 
-1. As a Vet, I want to be able to record patient surgery and anaesthesia logs
-- Description:
-I will sign in to the system. I will be able to search for a patient. If a patient does not exist
-I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
-2. As a Vet, I want to be able to view anaesthesia logs for patients
-- Description
-I will sign in to the system. I will be able to a search for a patient. Once I have selected a
-I will be able to search for previous surgery and anaesthesia logs
+14. As a Vet, I want to be able to record patient surgery and anaesthesia logs
+  - Description:
+    I will sign in to the system. I will be able to search for a patient. If a patient does not exist
+    I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
 
-14. I want to be able to view scheduled appointments
-- Description:  
-I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
+15. As a Vet, I want to be able to view anaesthesia logs for patients
+  - Description
+    I will sign in to the system. I will be able to a search for a patient. Once I have selected a
+    I will be able to search for previous surgery and anaesthesia logs
 
-15. Title: I want to be able to schedule an appointment
-- Description:
-I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
+16. I want to be able to view scheduled appointments
+  - Description:  
+    I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
+
+17. Title: I want to be able to schedule an appointment
+  - Description:
+    I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
 
 
-16. Prescription details
-As a vet (must be signed in as a vet)
+18. Prescription details
+  As a vet (must be signed in as a vet)
 
-16.1 I want to be able to create a new prescription
+18.1 I want to be able to create a new prescription
 
-Description/Details:
+  - Description/Details:
 
-16.1.1. I want to be able to record the date on which the prescription is created. 
+18.1.1. I want to be able to record the date on which the prescription is created. 
 
-Description/Details:
+  - Description/Details:
 
-16.1.2. I want be able to record the type of prescription. 
+18.1.2. I want be able to record the type of prescription. 
 
-Description/Details: This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. 
+  - Description/Details: This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. 
 
-16.1.3. I want to be able to record the dose per kilogram of body-weight. 
+18.1.3. I want to be able to record the dose per kilogram of body-weight. 
 
-Description/Details:
+  - Description/Details:
 
-16.1.4. I want to be able to record the route. 
+18.1.4. I want to be able to record the route. 
 
-Description/Details: 
+  - Description/Details: 
 
-16.1.5. I want to be able to record the duration of the prescription. 
+18.1.5. I want to be able to record the duration of the prescription. 
 
-Description/Details:
+  - Description/Details:
 
-16.1.6. I want to be able to record the route of administration. 
+18.1.6. I want to be able to record the route of administration. 
 
-Description/Details:
+  - Description/Details:
 
-16.1.7. I want to be able to sign the prescription as the authorizing veterinary. 
+18.1.7. I want to be able to sign the prescription as the authorizing veterinary. 
 
-Description/Details:
+  - Description/Details:
 
-16.2. I want to be able to view a past prescription 
+18.2. I want to be able to view a past prescription 
 
-Description/Details:
+  - Description/Details:
 
-16.2.1. I want to be able to view the date a prescription was prescribed. 
+18.2.1. I want to be able to view the date a prescription was prescribed. 
 
-Description/Details:
+  - Description/Details:
 
-16.2.2. I want to be able to view information about the prescription. 
+18.2.2. I want to be able to view information about the prescription. 
 
-Description/Details: This includes dosage, type, duration, and route of administration. 
+  - Description/Details: This includes dosage, type, duration, and route of administration. 
 
-16.2.3. I want to be able to view who authorized the prescription, including their signature. 
+18.2.3. I want to be able to view who authorized the prescription, including their signature. 
 
-Description/Details: 
+  - Description/Details: 
 
-17.1. As a Vet, I want to be able to record health certificates for a patient
+19.1. As a Vet, I want to be able to record health certificates for a patient
    - Description
      Once I have a patient selected I should be able to log/create health certificates for a patient.
 
-17.2. As a Vet, I want to view all health certificates given assigned to a patient
+19.2. As a Vet, I want to view all health certificates given assigned to a patient
    - Description
      Once I have a patient selected I should be able to view all previous health certificates.
    
-18.1. As a Vet, I want to be able to create new consent forms for a client
+20.1. As a Vet, I want to be able to create new consent forms for a client
    - Description
      Once I have selected a patient I want to be able to create a new consent form. When I create this consent
      form I should be able to list what a client is consenting to. Once I have listed what the client will consent
      to, the client and I should be able to sign the consent form.
      
-18.2. As a Vet, I want to be able to view past consent forms for a client
+20.2. As a Vet, I want to be able to view past consent forms for a client
    - Description
      Once I have selected a patient I should be able to access previous consent forms the client has signed for the patient.
 
 
-19. Examination Findings
-As a vet (must be signed in as a vet)
+21. Examination Findings
+    As a vet (must be signed in as a vet)
 
-19.1. I want to be able to create a new Examination findings
+21.1. I want to be able to create a new Examination findings
 
-Description/Details: This includes writing down any information about the examination, such as type of examination and any notes and concerns. 
+  - Description/Details: This includes writing down any information about the examination, such as type of examination and any notes and concerns. 
 
-19.2. I want to be able to view examination findings for a given patient. 
+21.2. I want to be able to view examination findings for a given patient. 
 
-Description/Details: 
+  - Description/Details: 
