@@ -84,20 +84,11 @@ I will be able to search for previous surgery and anaesthesia logs
 
 14. I want to be able to view scheduled appointments
 - Description:  
-I will log into the system  
-I will go to the schedule tab  
-I will view scheduled appointments  
+I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
 
 15. Title: I want to be able to schedule an appointment
 - Description:
-I log into the system   
-I go to the schedule tab   
-I click "Schedule new appointment"  
-I assign a date and time  
-I assign a client  
-If the client does not exist, I will be able to create a new patient profile  
-I assign a location  
-I click confirm appointment  
+I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
 
 
 
