@@ -17,12 +17,14 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
    - Description/Details
    After searching for a client and the system doesn't return a result, I want to be able to create a new client and track their: name, phone number, address, email, alternative caregiver contact information
+
 3) Title: I want to be able to search for a client
 
    - Description/Details:  
      I want to have a scroll able list of all the client's list and be able to scroll through them. As well as type in either their first and last name through a search bar and find them.
 
 4) Title: I want to be able to view patient information
+
    - Description/Details:
      As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to add in the information that is missing.
 
