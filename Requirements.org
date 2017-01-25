@@ -155,3 +155,21 @@ Description/Details: This includes dosage, type, duration, and route of administ
 
 Description/Details: 
 
+17.1. As a Vet, I want to be able to record health certificates for a patient
+   - Description
+     Once I have a patient selected I should be able to log/create health certificates for a patient.
+
+17.2. As a Vet, I want to view all health certificates given assigned to a patient
+   - Description
+     Once I have a patient selected I should be able to view all previous health certificates.
+   
+18.1. As a Vet, I want to be able to create new consent forms for a client
+   - Description
+     Once I have selected a patient I want to be able to create a new consent form. When I create this consent
+     form I should be able to list what a client is consenting to. Once I have listed what the client will consent
+     to, the client and I should be able to sign the consent form.
+     
+18.2. As a Vet, I want to be able to view past consent forms for a client
+   - Description
+     Once I have selected a patient I should be able to access previous consent forms the client has signed for the patient.
+
