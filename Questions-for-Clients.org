@@ -15,7 +15,7 @@
 
 * Kristy
 - Is it our sole responsibility to assure that all legal standards, as per ABVMA, are adhered to? Or will there be someone to review this very important matter as we develop the project?
--How do we want to handle record deletion? Should it be an automated process, or should an admin have to complete this task?
+- How do we want to handle record deletion? Should it be an automated process, or should an admin have to complete this task?
 
 * Marc-O
 - How are accounts created? Can anyone create an account? Does someone apply for an account, and another registered user verifies/authorizes them? Does another user/admin create accounts for other people?
