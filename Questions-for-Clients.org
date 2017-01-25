@@ -1,14 +1,14 @@
 * Justin
-- Who is this program for, what are their technical abilities?
 - What sort of devices do you expect to run this on?
 - What sort of devices would you like this to run on?
-- What sort of areas will you need to access this program/app in? IE what sort of internet connectivity are we looking at?
-- If we're doing phones or tablets, do you have particular models of phones in mind?
+- Are you supplying the devices to your volunteers or are they using personal devices?
+- When out in the community, what sort of internet do you generally have?
 - How do you track client communication?
-- Who is your base user?
+- What types of users do you expect to have?
 - How do you organize you current patient's records? Do you track everything by appointment?
 - Page 38: The EMR will provide a relatively cheap but efficient diagnostic tool when determining food or ingredient allergies.
 Can you go into more information on this idea?
+
 * mack1070101
 - Is there a data protection/confidentiality standard we need to comply to?
 - How many concurrent users does it need to work for?
