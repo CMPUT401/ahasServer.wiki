@@ -173,3 +173,14 @@ Description/Details:
    - Description
      Once I have selected a patient I should be able to access previous consent forms the client has signed for the patient.
 
+
+19. Examination Findings
+As a vet (must be signed in as a vet)
+
+19.1. I want to be able to create a new Examination findings
+
+Description/Details: This includes writing down any information about the examination, such as type of examination and any notes and concerns. 
+
+19.2. I want to be able to view examination findings for a given patient. 
+
+Description/Details: 
