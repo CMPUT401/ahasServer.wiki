@@ -153,15 +153,15 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
   - Description/Details: 
 
-21.1. As a Vet, I want to be able to record health certificates for a patient
+21.1. I want to be able to record health certificates for a patient
    - Description
      Once I have a patient selected I should be able to log/create health certificates for a patient.
 
-21.2. As a Vet, I want to view all health certificates given assigned to a patient
+21.2. I want to view all health certificates given assigned to a patient
    - Description
      Once I have a patient selected I should be able to view all previous health certificates.
    
-22.1. As a Vet, I want to be able to create new consent forms for a client
+22.1. I want to be able to create new consent forms for a client
    - Description
      Once I have selected a patient I want to be able to create a new consent form. When I create this consent
      form I should be able to list what a client is consenting to. Once I have listed what the client will consent
@@ -182,3 +182,27 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 24.2. I want to be able to view examination findings for a given patient. 
 
   - Description/Details: 
+
+25. I want to be able to record the follow up instructions given for a patient
+  - Description/Details:
+    As a vet, I want to be able to record any and all instructions given to the Client for follow up with their pet/patient.
+
+26. I want to be able to log any communication with the client
+   - Description/Details
+     As a vet, I want to be able to select a client and track all communications I have with a client.
+
+27.1 I want to be able to enter diagnostic testing results
+   - Description/Details
+     As a vet, I want to be able to enter and track diagnostic results. This includes Laboratory results, radiographs/photographs, and pathology reports.
+
+27.2 I want to be able to view past diagnostic testing results
+   - Description/Details
+     As a vet, I want to be able to select a client and have access to previous diagnostic results. Including: Laboratory results, radiographs/photographs, and pathology reports
+
+28. I want to be able to record the diagnoses for a given appointment
+   - Description/Details
+     As a vet, I want to be able to record the results of the diagnoses after that was found during a specific appointment
+
+29. I want to be able to record the prognosis for an appointment
+   - Description/Details
+     As a vet, I want to be able to record the prognosis for a patients treatment after an appointment
