@@ -25,3 +25,4 @@
 
 * Eric
 - How long is someone able to edit entries until its "finalized". Who decides when it's finalized? 
+- How many people should be allowed to access an edit page?
