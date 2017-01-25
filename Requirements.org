@@ -15,13 +15,13 @@ After searching for the client,
 
 2. Title: I want to be able to view patient information
 
-Description/Details:
-
+- Description/Details:
+As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to fill in the information that is missing/change the inaccurate information. (Must ask if this is admin only, or how changes to info will work). 
 
 3. Title: I want to be able to view patient history
 
-Description/Details:
-
+- Description/Details:
+As a vet I will be signed into the system and I want to be able to view a patient’s complaint/problem list, allergies, and prescriptions and adverse reactions to prescriptions. 
 
 4. Title: I want to be able to record steps while treating an animal
 
@@ -68,7 +68,7 @@ Description/Details:
 Description/Details:
 
 
-13. Title: I want to be able to record dietary information, including prescription and non prescription diets. As well as recommended changes to diet
+13. Title: I want to be able to record dietary information, including prescription and non prescription diets. As well as recommended changes to diet. 
 
 Description/Details:
 
