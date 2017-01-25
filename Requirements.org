@@ -42,37 +42,30 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
   - Description/Details:
 
-
 5. Title: I want to be able to add info without altering previous entries/I want to be able to add notes to an EMR after the finalization period has passed. 
 
   - Description/Details:
-
 
 6. Title: I want to be able to login to the system and provide a password for the login.
 
   - Description/Details:
 
-
 7. Title: I want to be able to view who made a change to the record.
 
   - Description/Details:
-
 
 8. Title: I want to receive reminders about preventative care.
 
   - Description/Details:
     Such preventative care such as vaccines and anti-parasitical medication
 
-
 9. Title: I want to be able to view the vaccines required by each patient. 
 
   - Description/Details:
 
-
 10. Title: I want to be able to record an animal receiving a vaccine and on which date. 
 
   - Description/Details:
-
 
 11. Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.
 
