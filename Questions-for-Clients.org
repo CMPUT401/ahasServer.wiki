@@ -11,3 +11,6 @@
 - How many concurrent users does it need to work for?
 - What are your back end capabilities/budget? (i.e hosting (assuming website))
 - What administrative privileges/tasks do you require to be done through the web interface?
+
+* Kristy
+- Is it our sole responsibility to assure that all legal standards, as per ABVMA, are adhered to? Or will there be someone to review this very important matter as we develop the project?
