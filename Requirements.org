@@ -91,4 +91,54 @@ I will log into the system, and go to the schedule tab. I will then view schedul
 I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
 
 
+16. Prescription details
+As a vet (must be signed in as a vet)
+
+16.1 I want to be able to create a new prescription
+
+Description/Details:
+
+16.1.1. I want to be able to record the date on which the prescription is created. 
+
+Description/Details:
+
+16.1.2. I want be able to record the type of prescription. 
+
+Description/Details: This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. 
+
+16.1.3. I want to be able to record the dose per kilogram of body-weight. 
+
+Description/Details:
+
+16.1.4. I want to be able to record the route. 
+
+Description/Details: 
+
+16.1.5. I want to be able to record the duration of the prescription. 
+
+Description/Details:
+
+16.1.6. I want to be able to record the route of administration. 
+
+Description/Details:
+
+16.1.7. I want to be able to sign the prescription as the authorizing veterinary. 
+
+Description/Details:
+
+16.2. I want to be able to view a past prescription 
+
+Description/Details:
+
+16.2.1. I want to be able to view the date a prescription was prescribed. 
+
+Description/Details:
+
+16.2.2. I want to be able to view information about the prescription. 
+
+Description/Details: This includes dosage, type, duration, and route of administration. 
+
+16.2.3. I want to be able to view who authorized the prescription, including their signature. 
+
+Description/Details: 
 
