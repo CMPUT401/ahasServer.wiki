@@ -71,17 +71,14 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
   - Description/Details:
 
-
 12. Title: I want to be able to enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
 
   - Description/Details:
-
 
 13. Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
 
   - Description/Details:
     As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
-
 
 14. As a Vet, I want to be able to record patient surgery and anaesthesia logs
   - Description:
