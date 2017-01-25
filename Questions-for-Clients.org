@@ -5,6 +5,7 @@
 - What sort of areas will you need to access this program/app in? IE what sort of internet connectivity are we looking at?
 - If we're doing phones or tablets, do you have particular models of phones in mind?
 - How do you track client communication?
+- Who is your base user?
 
 * mack1070101
 - Is there a data protection/confidentiality standard we need to comply to?
