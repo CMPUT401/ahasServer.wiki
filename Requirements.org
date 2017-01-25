@@ -68,10 +68,10 @@ Description/Details:
 Description/Details:
 
 
-13. Title: I want to be able to record dietary information, including prescription and non prescription diets. As well as recommended changes to diet. 
+13. Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
 
-Description/Details:
-
+-Description/Details:
+As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
 
 1. As a Vet, I want to be able to record patient surgery and anaesthesia logs
 - Description:
