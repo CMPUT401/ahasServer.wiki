@@ -206,3 +206,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 29. I want to be able to record the prognosis for an appointment
    - Description/Details
      As a vet, I want to be able to record the prognosis for a patients treatment after an appointment
+
+30. I want to be able to view the medical history of the patient
+   - Description/Details
+     As a vet I want to be able to look over the medical history of the patient. This include, chief complaint or a list of problems, vital signs, allergies, and prescriptions.
