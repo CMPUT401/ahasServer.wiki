@@ -21,7 +21,7 @@ Description/Details:  I want to have a scroll able list of all the client's list
 2. Title: I want to be able to view patient information
 
 - Description/Details:
-As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to fill in the information that is missing/change the inaccurate information. (Must ask if this is admin only, or how changes to info will work). 
+As a vet I will be signed into the system and I want to be able to select a patient from the system and view their species, age, color, tattoo/microchip, and reproductive status(neutered/spayed/intact. I should be able to select a patient either from a list of all patients or may be able to navigate to their information from a search through the owner. If this patient does not exist I should be able to add them and their info to the system. If the patient exists but any of this information is blank/inaccurate I should be able to add in the information that is missing.
 
 3. Title: I want to be able to view patient history
 
@@ -30,11 +30,11 @@ As a vet I will be signed into the system and I want to be able to view a patien
 
 4. Title: I want to be able to login with a username and password
 
-Description/Details: I can log in with my intended username and password and access the files.
+- Description/Details: I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
 
 Title: I want to be able to finalize a document after a certain amount of time
 
-Description/Details: I want to be able to edit the document until certain time has elapsed. After that time has passed, any additional notes regarding previous events should be made as a new entry on the record.
+- Description/Details: I want to be able to edit the document until certain time has elapsed. After that time has passed, any additional notes regarding previous events should be made as a new entry on the record.
 
 4. Title: I want to be able to record steps while treating an animal
 
