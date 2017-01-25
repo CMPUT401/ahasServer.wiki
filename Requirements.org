@@ -52,11 +52,9 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
   - Description/Details:
 
-
 7. Title: I want to be able to view who made a change to the record.
 
   - Description/Details:
-
 
 8. Title: I want to receive reminders about preventative care.
 
