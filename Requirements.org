@@ -74,12 +74,12 @@ Description/Details:
 
 
 1. As a Vet, I want to be able to record patient surgeriy and anaesthesia logs
-** Description:
+- Description:
 I will sign in to the system. I will be able to search for a patient. If a patient does not exist
 I will be able to create a new patient. I will be able to create new surgey and anaesthesia logs
 
 2. As a Vet, I want to be able to view anaesthesia logs for patients
-** Description
+- Description
 I will sign in to the system. I will be able to a search for a patient. Once I have selected a
 wI will be able to search for previous surgery and anaesthesia logs
 
