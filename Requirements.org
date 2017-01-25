@@ -11,7 +11,12 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 1. Title: I want to be able to view client information
 
 Description/Details:
-After searching for the client,  
+After searching for the client, I can click on their name and have access to their information which include Names, phone number, address, email, and an alternative caregiver contact information.
+
+Title: I want to be able to search for a client
+
+Description/Details:  I want to have a scroll able list of all the client's list and be able to scroll through them. As well as type in either their first and last name through a search bar and find them.
+(Not sure if this is needed ^)
 
 2. Title: I want to be able to view patient information
 
@@ -22,6 +27,14 @@ As a vet I will be signed into the system and I want to be able to select a pati
 
 - Description/Details:
 As a vet I will be signed into the system and I want to be able to view a patient’s complaint/problem list, allergies, and prescriptions and adverse reactions to prescriptions. 
+
+4. Title: I want to be able to login with a username and password
+
+Description/Details: I can log in with my intended username and password and access the files.
+
+Title: I want to be able to finalize a document after a certain amount of time
+
+Description/Details: I want to be able to edit the document until certain time has elapsed. After that time has passed, any additional notes regarding previous events should be made as a new entry on the record.
 
 4. Title: I want to be able to record steps while treating an animal
 
