@@ -88,7 +88,6 @@ I request to sign up. I can sign up directly by entering an email, a password, a
     I will sign in to the system. I will be able to search for a patient. If a patient does not exist
     I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
 
-
 15. As a Vet, I want to be able to view anaesthesia logs for patients
   - Description
     I will sign in to the system. I will be able to a search for a patient. Once I have selected a
@@ -101,7 +100,6 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 17. Title: I want to be able to schedule an appointment
   - Description:
     I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
-
 
 18. Prescription details
   As a vet (must be signed in as a vet)
