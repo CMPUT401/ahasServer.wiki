@@ -6,7 +6,7 @@
 - If we're doing phones or tablets, do you have particular models of phones in mind?
 - How do you track client communication?
 - Who is your base user?
-
+- How do you organize you current patient's records? Do you track everything by appointment?
 * mack1070101
 - Is there a data protection/confidentiality standard we need to comply to?
 - How many concurrent users does it need to work for?
