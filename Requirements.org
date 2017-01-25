@@ -63,6 +63,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
   - Description/Details:
     Such preventative care such as vaccines and anti-parasitical medication
 
+
 9. Title: I want to be able to view the vaccines required by each patient. 
 
   - Description/Details:
@@ -88,10 +89,12 @@ I request to sign up. I can sign up directly by entering an email, a password, a
   - Description/Details:
     As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
 
+
 14. As a Vet, I want to be able to record patient surgery and anaesthesia logs
   - Description:
     I will sign in to the system. I will be able to search for a patient. If a patient does not exist
     I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
+
 
 15. As a Vet, I want to be able to view anaesthesia logs for patients
   - Description
