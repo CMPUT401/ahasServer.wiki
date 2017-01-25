@@ -58,7 +58,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
   - Description/Details:
 
 
-8. Title: I want to receive reminders about preventative care 
+8. Title: I want to receive reminders about preventative care.
 
   - Description/Details:
     Such preventative care such as vaccines and anti-parasitical medication
@@ -74,7 +74,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
   - Description/Details:
 
 
-11. Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight
+11. Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.
 
   - Description/Details:
 
