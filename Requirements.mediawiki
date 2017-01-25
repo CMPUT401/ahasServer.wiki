@@ -1,6 +1,12 @@
 * User Stories
+** Structure
 
-As a vet:
+Title: As a visitor user, I want to sign up
+
+Description/Details:
+I request to sign up. I can sign up directly by entering an email, a password, and a captcha or I can sign up using a Facebook, Twitter, or Google account. If the system cannot retrieve an email address from these accounts, I am asked to provide it manually. If I provide my email myself, I need to confirm that it is mine by clicking on the link which is sent to it.
+
+**As a vet:
 
 - I want to be able to view client information
 - I want to be able to view patient information
