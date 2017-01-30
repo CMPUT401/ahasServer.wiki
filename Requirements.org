@@ -16,7 +16,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 2) Title: I want to be able to add new client information
 
    - Description/Details:
-   After searching for a client and the system doesn't return a result, I want to be able to create a new client and track their: name, phone number, address, email, alternative caregiver contact information
+     After searching for a client and the system doesn't return a result, I want to be able to create a new client and track their: name, phone number, address, email, alternative caregiver contact information
 
 3) Title: I want to be able to search for a client
 
