@@ -11,7 +11,7 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 1) Title: I want to be able to view client information
 
    - Description/Details:
-     After searching for the client, I can click on their name and have access to their information which include Names, phone number, address, email, and an alternative caregiver contact information.
+     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number).
 
 2) Title: I want to be able to add new client information
 
