@@ -96,7 +96,7 @@ ID3.0.2: I want to have the medical history entry auto finalized after 2 hours(?
    - Description/Details:
      After two hours of opening the notes, I need the notes to auto finalize it so that no one is able to tamper with any of the information inside. The only thing that I'll be able to do is print the sheet. 
 
-ID3.0.3: I want to be add new side notes after the medical history entry has been finalized.
+ID3.0.3: I want to be add new side notes after the medical history entry.
    - Description/Details:
      After the notes have been finalized, if I want to add new notes, then I should be allowed to add side notes and sign them with my initials so that everyone can see the note.
 
