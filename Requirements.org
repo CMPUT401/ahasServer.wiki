@@ -42,7 +42,7 @@ ID1.1.3: I want a scroll able list to search for a patient or client
 
 ID2.0.0: I want to be able to view patient information
    - Description/Details:
-     As a vet I will be signed into the system and I want to be able to select a patient from the system and view their Names, phone number(at least one more would be nice), email, and an alternative caregiver contact information (name and phone number). As well as space to be able to specify the three impotent documents. Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
+     As a vet I will be signed into the system and I want to be able to select a patient from the system and view their Names, phone number(at least one more would be nice), email, and an alternative caregiver contact information (name and phone number). As well as space to be able to specify the three impotent documents(Once I have a patient selected I should be able to log/create health certificates for a patient). Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
       
 ID2.0.1: I want to be reminded when next things are due
    - Description/Details:
@@ -60,24 +60,33 @@ ID2.0.4: I want to be able to view patient history
    - Description/Details:
      As a vet I want to be able to view a patient's history through a scroll able list. The list contains things such as vaccine history- where in body, by who.
 
-ID2.0.5: I want to be able to view Medication list
+ID2.0.5: I want to be able to view Medication list and add if necessary 
    - Description/Details:
      As a vet I want to be able to view a patient's Medication list. Which is a list of all the medications that they've been on, chronologically
 
-ID2.0.6: I want to be able to view Lab Result
+ID2.0.6: I want to be able to view Lab Result and add if necessary 
    - Description/Details:
      As a vet I want to be able to scan in my lab result fines and be able to view them when clicked on.
 
-ID2.0.7: I want to be able to view Radiography
+ID2.0.7: I want to be able to view Radiography and add if necessary 
    - Description/Details:
      As a vet I want to be able to view the list of past radio graphs keep radio graphs, doesn’t need separate graph, regular history, double click to open up images would be nice( Comes by email) 
+
+ID2.0.8:I want to be able to view patient vaccination history and add if necessary 
+   - Description/Details:
+     As a vet I want to be able to view a patient's vaccination history through a scroll able list. The list contains things such as vaccine history- where in body, by who as well as date, time. As well as enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
+
+ID2.0.9: I want to be able to log any communication with the client
+    - Description/Details
+      As a vet, I want to be able to select a client and track all communications I have with a client after forums are finalized and I can click add note and track the communications
 
 *** Checkup Forum 
 /Must Have:/
 
 ID3.0.0: I want to be add new set of notes for the day.
    - Description/Details:
-     As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds.
+     As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds. Add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.(not sure if this belongs here or somewhere else) record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. examination findings.
+
 
 ID3.0.1: I want to be add a signature at the end
    - Description/Details:
@@ -91,6 +100,9 @@ ID3.0.3: I want to be add new side notes after the notes has been finalized.
    - Description/Details:
      After the notes have been finalized, if I want to add new notes, then I should be allowed to add side notes and sign them with my initials so that everyone can see the note.
 
+ID3.0.4: I want to be able to record the follow up instructions given for a patient
+    - Description/Details:
+      As a vet, I want to be able to record any and all instructions given to the Client for follow up with their pet/patient.
 /Nice to Have:/
 
 ID3.1.0: I want to be able to interact with a diagram.
@@ -130,106 +142,17 @@ ID6.1.1: I want to be able to order new supplies
    - Description/Details:
      As a user, I want to be able place an order for more product by being able to access supplier information
 
+*** Login
+/Must Have:/
 
-*** I dont know where to put these
-
-7) Title: I want to be able to login with a username and password
+ID7.0.0: I want to be able to login with a username and password
 
    - Description/Details: 
      I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
 
+*** I dont know where to put these
+  
 
-13) Title: I want to be able to view the vaccines required by each patient. 
-
-    - Description/Details:
-
-14) Title: I want to be able to record an animal receiving a vaccine and on which date. 
-
-    - Description/Details:
-
-15) Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.
-
-    - Description/Details:
-
-16) Title: I want to be able to enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
-
-    - Description/Details:
-
-17) Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
-
-    - Description/Details:
-      As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
-
-18) As a Vet, I want to be able to record patient surgery and anaesthesia logs
-    - Description:
-      I will sign in to the system. I will be able to search for a patient. If a patient does not exist
-      I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
-
-19) As a Vet, I want to be able to view anaesthesia logs for patients
-    - Description
-      I will sign in to the system. I will be able to a search for a patient. Once I have selected a
-      I will be able to search for previous surgery and anaesthesia logs
-
-
-22) Prescription details
-  As a vet (must be signed in as a vet)
-
-    1) I want to be able to create a new prescription
-
-       - Description/Details:
-
-    1.1) I want to be able to record the date on which the prescription is created. 
-
-       - Description/Details:
-
-       1.2) I want be able to record the type of prescription. 
-
-       - Description/Details: This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. 
-
-       1.3) I want to be able to record the dose per kilogram of body-weight. 
-
-       - Description/Details:
-
-       1.4) I want to be able to record the route. 
-
-       - Description/Details: 
-
-       1.5) I want to be able to record the duration of the prescription. 
-
-       - Description/Details:
-
-       1.6) I want to be able to record the route of administration. 
-
-       - Description/Details:
-
-       1.7) I want to be able to sign the prescription as the authorizing veterinary. 
-
-       - Description/Details:
-
-    - I want to be able to view a past prescription 
-
-      - Description/Details:
-
-    2.1) I want to be able to view the date a prescription was prescribed. 
-
-      - Description/Details:
-
-      2.2) I want to be able to view information about the prescription. 
-
-      - Description/Details: This includes dosage, type, duration, and route of administration. 
-
-      2.3) I want to be able to view who authorized the prescription, including their signature. 
-
-      - Description/Details: 
-
-23) I want to be able to record health certificates for a patient
-    - Description
-      Once I have a patient selected I should be able to log/create health certificates for a patient.
-
-24) I want to view all health certificates given assigned to a patient
-    - Description
-      Once I have a patient selected I should be able to view all previous health certificates.
-   
 25) I want to be able to create new consent forms for a client
     - Description
       Once I have selected a patient I want to be able to create a new consent form. When I create this consent
@@ -240,34 +163,5 @@ ID6.1.1: I want to be able to order new supplies
     - Description
       Once I have selected a patient I should be able to access previous consent forms the client has signed for the patient.
 
-27) I want to be able to create a new Examination findings
 
-    - Description/Details: This includes writing down any information about the examination, such as type of examination and any notes and concerns. 
 
-28) I want to be able to view examination findings for a given patient. 
-
-    - Description/Details: 
-
-29) I want to be able to record the follow up instructions given for a patient
-    - Description/Details:
-      As a vet, I want to be able to record any and all instructions given to the Client for follow up with their pet/patient.
-
-30) I want to be able to log any communication with the client
-    - Description/Details
-      As a vet, I want to be able to select a client and track all communications I have with a client.
-
-31) I want to be able to enter diagnostic testing results
-    - Description/Details
-      As a vet, I want to be able to enter and track diagnostic results. This includes Laboratory results, radiographs/photographs, and pathology reports.
-
-32) I want to be able to view past diagnostic testing results
-    - Description/Details
-      As a vet, I want to be able to select a client and have access to previous diagnostic results. Including: Laboratory results, radiographs/photographs, and pathology reports
-
-33) I want to be able to record the diagnoses for a given appointment
-    - Description/Details
-      As a vet, I want to be able to record the results of the diagnoses after that was found during a specific appointment
-
-34) I want to be able to record the prognosis for an appointment
-    - Description/Details
-      As a vet, I want to be able to record the prognosis for a patients treatment after an appointmen
