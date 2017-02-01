@@ -8,20 +8,42 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 
 ** As a vet:
 
-1) Title: I want to be able to view client information
+*** Searching
+/Must Haves:/
 
+ID1.0.0: I want to be able to search for a client through a search bar
+   - Description/Details:  
+     I want to have a search bar where I can find the patient or client through either their first name, last name, phone number, or patient name. Once that information is entered, I will be able to click on their name and access their information.
+
+/Nice to Have:/
+
+ID1.1.0: I want to be able to preview client information
+   - Description/Details:
+     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number). As well as space to be able to specify the three impotent documents. Extra notes section, Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
+
+ID1.1.1: I want to be able to search for a client through a client only search
+   - Description/Details:  
+     I want to have a search bar where I can find the client through either their first name, last name, or phone number. Once that information is entered, I will be able to click on their name and access their information.
+
+ID1.1.2: I want to be able to search for a patient through a patient only search
+   - Description/Details:  
+     I want to have a search bar where I can find the patient through either their first name or last name. Once that information is entered, I will be able to click on their name and access their information.
+
+ID1.1.3: I want a scroll able list to search for a patient or client
+   - Description/Details:  
+     I want to have a scroll able list where I can scroll through and select the patient or client that I want.
+
+
+
+1) Title: I want to be able to view client information
    - Description/Details:
      After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number).
 
 2) Title: I want to be able to add new client information
-
    - Description/Details:
      After searching for a client and the system doesn't return a result, I want to be able to create a new client and track their: name, phone number, address, email, alternative caregiver contact information
 
-3) Title: I want to be able to search for a client
 
-   - Description/Details:  
-     I want to have a scroll able list of all the client's list and be able to scroll through them. As well as type in either their first and last name through a search bar and find them.
 
 4) Title: I want to be able to view patient information
 
