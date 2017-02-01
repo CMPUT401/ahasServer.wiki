@@ -83,7 +83,7 @@ ID2.0.9: I want to be able to log any communication with the client
 *** Checkup Forum 
 /Must Have:/
 
-ID3.0.0: I want to be add new set of notes for the day.
+ID3.0.0: I want to be add new medical history entry.
    - Description/Details:
      As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds. Add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.(not sure if this belongs here or somewhere else) record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. examination findings.
 
@@ -92,11 +92,11 @@ ID3.0.1: I want to be add a signature at the end
    - Description/Details:
      As a vet, I want to be able to sign off on what I've written on and it has to be signed before I'm allowed to close the document.
 
-ID3.0.2: I want to have the set of notes auto finalized after 2 hours(?).
+ID3.0.2: I want to have the medical history entry auto finalized after 2 hours(?).
    - Description/Details:
      After two hours of opening the notes, I need the notes to auto finalize it so that no one is able to tamper with any of the information inside. The only thing that I'll be able to do is print the sheet. 
 
-ID3.0.3: I want to be add new side notes after the notes has been finalized.
+ID3.0.3: I want to be add new side notes after the medical history entry has been finalized.
    - Description/Details:
      After the notes have been finalized, if I want to add new notes, then I should be allowed to add side notes and sign them with my initials so that everyone can see the note.
 
