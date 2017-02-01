@@ -103,32 +103,36 @@ ID2.0.4 I want to be able to view patient history
 
 *** Scheduling
 /Must Have:/
-4.0.0:I want to be able to view scheduled appointments
-    - Description:  
-      I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
 
-4.0.1: I want to be able to schedule an appointment
-    - Description:
-      I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
+ID4.0.0:I want to be able to view scheduled appointments
+   - Description/Details:
+     I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
+
+ID4.0.1: I want to be able to schedule an appointment
+   - Description/Details:
+     I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
 
 *** Human Resources
 /Must Have:/
-5.0.0:I want to be able to search for contact information of AHAS staff members.
-    - Description/Details
-      As a user, I want to be able to search for the contact information of Veterinarians, Volunteers, and Labs or Supply companies.
 
-5.0.1:I want to be able to view the contact information of AHAS staff members.
-    - Description/Details
-      After searching for the members, I want to be able to click on their name and see their information that includes Main phone number, and fax number & address & email.
+ID5.0.0:I want to be able to search for contact information of AHAS staff members.
+   - Description/Details:
+     As a user, I want to be able to search for the contact information of Veterinarians, Volunteers, and Labs or Supply companies.
+
+ID5.0.1:I want to be able to view the contact information of AHAS staff members.
+   - Description/Details:
+     After searching for the members, I want to be able to click on their name and see their information that includes Main phone number, and fax number & address & email.
 
 *** Inventory
 /Nice To Have:/
-6.1.0:I want to be able to search an inventory of AHAS supplies
-    - Description/Details
-      As a vet, I want to be able to search through AHAS' inventory for medications, pet food, medical supplies, or other.
 
-6.1.1:I want to be able to order new supplies
-    - As a user, I want to be able place an order for more product by being able to access supplier information
+ID6.1.0:I want to be able to search an inventory of AHAS supplies
+   - Description/Details:
+     As a vet, I want to be able to search through AHAS' inventory for medications, pet food, medical supplies, or other.
+
+ID6.1.1:I want to be able to order new supplies
+   - Description/Details:
+     As a user, I want to be able place an order for more product by being able to access supplier information
 
 
 *** I dont know where to put these
