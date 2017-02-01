@@ -56,7 +56,7 @@ ID2.0.3: I want to be able to put and view pictures of the patient
    - Description:
      I want to be able to put and view the pictures of the patient when visiting the Patient information page.
 
-ID2.0.4 I want to be able to view patient history
+ID2.0.4: I want to be able to view patient history
    - Description/Details:
      As a vet I will be signed into the system and I want to be able to view a patient's history. This includes Separate History, Medication list, Lab Result, Radiography.
 
@@ -104,7 +104,7 @@ ID2.0.4 I want to be able to view patient history
 *** Scheduling
 /Must Have:/
 
-ID4.0.0:I want to be able to view scheduled appointments
+ID4.0.0: I want to be able to view scheduled appointments
    - Description/Details:
      I will log into the system, and go to the schedule tab. I will then view scheduled appointments. I will be able to view the schedule in a 7 day format.
 
@@ -115,22 +115,22 @@ ID4.0.1: I want to be able to schedule an appointment
 *** Human Resources
 /Must Have:/
 
-ID5.0.0:I want to be able to search for contact information of AHAS staff members.
+ID5.0.0: I want to be able to search for contact information of AHAS staff members.
    - Description/Details:
      As a user, I want to be able to search for the contact information of Veterinarians, Volunteers, and Labs or Supply companies.
 
-ID5.0.1:I want to be able to view the contact information of AHAS staff members.
+ID5.0.1: I want to be able to view the contact information of AHAS staff members.
    - Description/Details:
      After searching for the members, I want to be able to click on their name and see their information that includes Main phone number, and fax number & address & email.
 
 *** Inventory
 /Nice To Have:/
 
-ID6.1.0:I want to be able to search an inventory of AHAS supplies
+ID6.1.0: I want to be able to search an inventory of AHAS supplies
    - Description/Details:
      As a vet, I want to be able to search through AHAS' inventory for medications, pet food, medical supplies, or other.
 
-ID6.1.1:I want to be able to order new supplies
+ID6.1.1: I want to be able to order new supplies
    - Description/Details:
      As a user, I want to be able place an order for more product by being able to access supplier information
 
