@@ -33,11 +33,12 @@ ID1.1.3: I want a scroll able list to search for a patient or client
    - Description/Details:  
      I want to have a scroll able list where I can scroll through and select the patient or client that I want.
 
+*** Patient File
+/Must Haves:/
 
-
-1) Title: I want to be able to view client information
+ID2.0.0: I want to be able to view client information
    - Description/Details:
-     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number).
+     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number) As well as space to be able to specify the three impotent documents. Extra notes section, Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
 
 2) Title: I want to be able to add new client information
    - Description/Details:
