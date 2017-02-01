@@ -139,11 +139,6 @@ ID6.1.1: I want to be able to order new supplies
      I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
 
 
-10) Title: I want to be able to add info without altering previous entries/I want to be able to add notes to an EMR after the finalization period has passed. 
-
-    - Description/Details:
-
-
 13) Title: I want to be able to view the vaccines required by each patient. 
 
     - Description/Details:
