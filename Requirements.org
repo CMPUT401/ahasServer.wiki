@@ -58,48 +58,44 @@ ID2.0.3: I want to be able to put and view pictures of the patient
 
 ID2.0.4: I want to be able to view patient history
    - Description/Details:
-     As a vet I will be signed into the system and I want to be able to view a patient's history. This includes Separate History, Medication list, Lab Result, Radiography.
+     As a vet I want to be able to view a patient's history through a scroll able list. The list contains things such as vaccine history- where in body, by who.
+
+ID2.0.5: I want to be able to view Medication list
+   - Description/Details:
+     As a vet I want to be able to view a patient's Medication list. Which is a list of all the medications that they've been on, chronologically
+
+ID2.0.6: I want to be able to view Lab Result
+   - Description/Details:
+     As a vet I want to be able to scan in my lab result fines and be able to view them when clicked on.
+
+ID2.0.7: I want to be able to view Radiography
+   - Description/Details:
+     As a vet I want to be able to view the list of past radio graphs keep radio graphs, doesn’t need separate graph, regular history, double click to open up images would be nice( Comes by email) 
 
 *** Checkup Forum 
-9) Title: I want to be able to record steps while treating an animal
+/Must Have:/
 
+ID3.0.0: I want to be add new set of notes for the day.
    - Description/Details:
+     As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds.
 
-10) Title: I want to be able to add info without altering previous entries/I want to be able to add notes to an EMR after the finalization period has passed. 
+ID3.0.1: I want to be add a signature at the end
+   - Description/Details:
+     As a vet, I want to be able to sign off on what I've written on and it has to be signed before I'm allowed to close the document.
 
-    - Description/Details:
+ID3.0.2: I want to have the set of notes auto finalized after 2 hours(?).
+   - Description/Details:
+     After two hours of opening the notes, I need the notes to auto finalize it so that no one is able to tamper with any of the information inside. The only thing that I'll be able to do is print the sheet. 
 
+ID3.0.3: I want to be add new side notes after the notes has been finalized.
+   - Description/Details:
+     After the notes have been finalized, if I want to add new notes, then I should be allowed to add side notes and sign them with my initials so that everyone can see the note.
 
-13) Title: I want to be able to view the vaccines required by each patient. 
+/Nice to Have:/
 
-    - Description/Details:
-
-14) Title: I want to be able to record an animal receiving a vaccine and on which date. 
-
-    - Description/Details:
-
-15) Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.
-
-    - Description/Details:
-
-16) Title: I want to be able to enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
-
-    - Description/Details:
-
-17) Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
-
-    - Description/Details:
-      As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
-
-18) As a Vet, I want to be able to record patient surgery and anaesthesia logs
-    - Description:
-      I will sign in to the system. I will be able to search for a patient. If a patient does not exist
-      I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
-
-19) As a Vet, I want to be able to view anaesthesia logs for patients
-    - Description
-      I will sign in to the system. I will be able to a search for a patient. Once I have selected a
-      I will be able to search for previous surgery and anaesthesia logs
+ID3.1.0: I want to be able to interact with a diagram.
+   - Description/Details:
+     It would be nice to have a intractable diagram of the animal so that I can make additional notes as needed.
 
 *** Scheduling
 /Must Have:/
@@ -146,6 +142,46 @@ ID6.1.1: I want to be able to order new supplies
 11) Title: I want to be able to view who made a change to the record.
 
     - Description/Details:
+
+9) Title: I want to be able to record steps while treating an animal
+
+   - Description/Details:
+
+10) Title: I want to be able to add info without altering previous entries/I want to be able to add notes to an EMR after the finalization period has passed. 
+
+    - Description/Details:
+
+
+13) Title: I want to be able to view the vaccines required by each patient. 
+
+    - Description/Details:
+
+14) Title: I want to be able to record an animal receiving a vaccine and on which date. 
+
+    - Description/Details:
+
+15) Title: I want to be able to add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.
+
+    - Description/Details:
+
+16) Title: I want to be able to enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
+
+    - Description/Details:
+
+17) Title: I want to be able to record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. 
+
+    - Description/Details:
+      As a vet I will be signed into the system, should be able to navigate to the patient info and record dietary info. During visits I want to be able to record recommended changes to diet, which I will be able to view again at a later time. 
+
+18) As a Vet, I want to be able to record patient surgery and anaesthesia logs
+    - Description:
+      I will sign in to the system. I will be able to search for a patient. If a patient does not exist
+      I will be able to create a new patient. I will be able to create new surgery and anaesthesia logs
+
+19) As a Vet, I want to be able to view anaesthesia logs for patients
+    - Description
+      I will sign in to the system. I will be able to a search for a patient. Once I have selected a
+      I will be able to search for previous surgery and anaesthesia logs
 
 
 22) Prescription details
