@@ -1,4 +1,2 @@
-** Connected Component
-[[https://github.com/CMPUT401/ahas/blob/master/docs/ConnectedComponent.jpeg]]
-
+** Connected Components
 [[https://github.com/CMPUT401/ahas/blob/master/docs/ConnectedComponent.jpg]]
