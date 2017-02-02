@@ -105,7 +105,7 @@ ID3.0.4: I want to be able to record the follow up instructions given for a pati
       As a vet, I want to be able to record any and all instructions given to the Client for follow up with their pet/patient.
 /Nice to Have:/
 
-ID3.1.0: I want to be able to interact with a diagram.
+ID3.1.0: I want to be able to interact with a anatomical diagram.
    - Description/Details:
      It would be nice to have a intractable diagram of the animal so that I can make additional notes as needed.
 
