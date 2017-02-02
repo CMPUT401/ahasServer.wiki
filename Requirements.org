@@ -23,7 +23,7 @@ ID1.0.1: I want to be able to add new client information
 
 ID1.1.0: I want to be able to preview client information
    - Description/Details:
-     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number). As well as space to be able to specify the three impotent documents. Extra notes section, Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
+     After searching for the client, I can click on their name and have access to their information which include Names, phone number(at least one more would be nice), email(nice to have), and an alternative caregiver contact information (name and phone number) extra notes section, Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both) as well as space to be able to specify the three important documents. 
 
 ID1.1.1: I want to be able to search for a client through a client only search
    - Description/Details:  
@@ -42,7 +42,7 @@ ID1.1.3: I want a scroll able list to search for a patient or client
 
 ID2.0.0: I want to be able to view patient information
    - Description/Details:
-     As a vet I will be signed into the system and I want to be able to select a patient from the system and view their Names, phone number(at least one more would be nice), email, and an alternative caregiver contact information (name and phone number). As well as space to be able to specify the three impotent documents(Once I have a patient selected I should be able to log/create health certificates for a patient). Pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both).
+     As a vet I will be signed into the system and I want to be able to select a patient from the system and view their Names, phone number(at least one more would be nice), email, and an alternative caregiver contact information (name and phone number) pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both)as well as space to be able to specify the three impotent documents(Once I have a patient selected I should be able to log/create health certificates for a patient). 
       
 ID2.0.1: I want to be reminded when next things are due
    - Description/Details:
@@ -58,7 +58,7 @@ ID2.0.3: I want to be able to put and view pictures of the patient
 
 ID2.0.4: I want to be able to view patient history
    - Description/Details:
-     As a vet I want to be able to view a patient's history through a scroll able list. The list contains things such as vaccine history- where in body, by who.
+     As a vet I want to be able to view a patient's history through a scroll able list. This list contains every checkup the patient has had up until this point.
 
 ID2.0.5: I want to be able to view Medication list and add if necessary 
    - Description/Details:
@@ -78,14 +78,14 @@ ID2.0.8:I want to be able to view patient vaccination history and add if necessa
 
 ID2.0.9: I want to be able to log any communication with the client
     - Description/Details
-      As a vet, I want to be able to select a client and track all communications I have with a client after forums are finalized and I can click add note and track the communications
+      As a vet, I want to be able to select a client and track all communications I have with a client. After forums are finalized I can click add note and track the communications
 
 *** Checkup Forum 
 /Must Have:/
 
 ID3.0.0: I want to be add new medical history entry.
    - Description/Details:
-     As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds. Add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight.(not sure if this belongs here or somewhere else) record dietary information, including prescription and non prescription diets. I also want to be able to record as recommended changes to diet. This includes the drug/treatment prescribed, if a drug/treatment is prescribed. This also includes nutritional, and alternative treatment prescriptions. examination findings.
+     As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds. Add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight record dietary information, including prescription and non prescription diets. I also want to be able to record recommended changes to diet, the drug/treatment prescribed, if a drug/treatment is prescribed, nutritional, alternative treatment, prescriptions, and examination findings.
 
 
 ID3.0.1: I want to be add a signature at the end
