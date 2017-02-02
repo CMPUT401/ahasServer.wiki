@@ -44,9 +44,9 @@ ID2.0.0: I want to be able to view patient information
    - Description/Details:
      As a vet I will be signed into the system and I want to be able to select a patient from the system and view their Names, phone number(at least one more would be nice), email, and an alternative caregiver contact information (name and phone number) pets name(how ever many, their gender, and their reproduction status), Animal ID(tattoo/microchip or both)as well as space to be able to specify the three impotent documents(Once I have a patient selected I should be able to log/create health certificates for a patient). 
       
-ID2.0.1: I want to be reminded when next things are due
+ID2.0.1: I want to be reminded when preventative care items are due
    - Description/Details:
-     After accessing the patient menu, I want to be able to see which things are due or almost about to be due such preventative care such as vaccines and anti-parasitical medication. It would be nice if they were color coded so we can differentiate between the two easily.
+     After accessing the patient menu, I want to be able to see which vaccines and anti-parasitical medications are due or almost about to be due. It would be nice if they were color coded so we can differentiate between the two easily.
 
 ID2.0.2: I want to be able create an entry for a first time patient
    - Description:
@@ -62,19 +62,19 @@ ID2.0.4: I want to be able to view patient history
 
 ID2.0.5: I want to be able to view Medication list and add if necessary 
    - Description/Details:
-     As a vet I want to be able to view a patient's Medication list. Which is a list of all the medications that they've been on, chronologically
+     As a vet I want to be able to view a patient's Medication list. Which is a list of all the medications that they've been on, chronologically.
 
-ID2.0.6: I want to be able to view Lab Result and add if necessary 
+ID2.0.6: I want to be able to view Lab Results and add if necessary 
    - Description/Details:
-     As a vet I want to be able to scan in my lab result fines and be able to view them when clicked on.
+     As a vet I want to be able to scan in my lab result files and be able to view them when clicked on.
 
 ID2.0.7: I want to be able to view Radiography and add if necessary 
    - Description/Details:
-     As a vet I want to be able to view the list of past radio graphs keep radio graphs, doesn’t need separate graph, regular history, double click to open up images would be nice( Comes by email) 
+     As a vet I want to be able to view the list of past radiographs. Double clicking to open up images would be nice.
 
 ID2.0.8:I want to be able to view patient vaccination history and add if necessary 
    - Description/Details:
-     As a vet I want to be able to view a patient's vaccination history through a scroll able list. The list contains things such as vaccine history- where in body, by who as well as date, time. As well as enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment 
+     As a vet I want to be able to view a patient's vaccination history through a scrollable list. The list contains things such as vaccine history- where in body, by who as well as date, time, as well as enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment.
 
 ID2.0.9: I want to be able to log any communication with the client
     - Description/Details
@@ -107,7 +107,7 @@ ID3.0.4: I want to be able to record the follow up instructions given for a pati
 
 ID3.1.0: I want to be able to interact with a anatomical diagram.
    - Description/Details:
-     It would be nice to have a intractable diagram of the animal so that I can make additional notes as needed.
+     It would be nice to have a interactable diagram of the animal so that I can make additional notes as needed.
 
 *** Scheduling
 /Must Have:/
@@ -118,7 +118,7 @@ ID4.0.0: I want to be able to view scheduled appointments
 
 ID4.0.1: I want to be able to schedule an appointment
    - Description/Details:
-     I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client. If the client does not exist, I will be able to create a new patient profile. I assign a location, and click confirm appointment.
+     I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client.I assign a location, and click confirm appointment.
 
 *** Human Resources
 /Must Have:/
