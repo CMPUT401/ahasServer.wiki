@@ -14,6 +14,10 @@ I request to sign up. I can sign up directly by entering an email, a password, a
 ID1.0.0: I want to be able to search for a client through a search bar
    - Description/Details:  
      I want to have a search bar where I can find the patient or client through either their first name, last name, phone number, or patient name. Once that information is entered, I will be able to click on their name and access their information.
+Tests:
+	- Try it with an empty client name
+	- Try it with a full name
+	- Try it with a partial name
 
 ID1.0.1: I want to be able to add new client information
    - Description/Details:
