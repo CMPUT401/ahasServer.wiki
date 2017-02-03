@@ -68,10 +68,18 @@ ID2.0.0: I want to be able to view patient information
 ID2.0.1: I want to be reminded when preventative care items are due
    - Description/Details:
      After accessing the patient menu, I want to be able to see which vaccines and anti-parasitical medications are due or almost about to be due. It would be nice if they were color coded so we can differentiate between the two easily.
+Tests:
+	- Try viewing the page when nothing is due
+	- Try viewing the page when there something is due soon
+	- Try viewing the page after a due date
 
 ID2.0.2: I want to be able create an entry for a first time patient
    - Description:
      As a vet, I want to be able to add an entry that tracks the patients demographics. This includes: Species, age, color, tattoo/microchip, and reproductive status (neutered/spayed/intact).
+Tests:
+	- Try entering complete information
+	- Try entering incomplete information
+	- Try leaving the information blank
 
 ID2.0.3: I want to be able to put and view pictures of the patient
    - Description:
@@ -80,46 +88,82 @@ ID2.0.3: I want to be able to put and view pictures of the patient
 ID2.0.4: I want to be able to view patient history
    - Description/Details:
      As a vet I want to be able to view a patient's history through a scroll able list. This list contains every checkup the patient has had up until this point.
+Tests:
+	- Try viewing the history of a patient without a history
+	- Try viewing the history of a patient with an extensive history
 
 ID2.0.5: I want to be able to view Medication list and add if necessary 
    - Description/Details:
      As a vet I want to be able to view a patient's Medication list. Which is a list of all the medications that they've been on, chronologically.
+Tests:
+	- Try viewing the medication list of a patient without a medication history
+	- Try viewing the medication list of a patient without an extensive medication history
+	- Try adding a medication
 
 ID2.0.6: I want to be able to view Lab Results and add if necessary 
    - Description/Details:
      As a vet I want to be able to scan in my lab result files and be able to view them when clicked on.
+Tests:
+	- Try viewing the lab result list of a patient without a lab result history
+	- Try viewing the lab result list of a patient without an extensive lab result history
+	- Try adding a lab result
 
 ID2.0.7: I want to be able to view Radiography and add if necessary 
    - Description/Details:
      As a vet I want to be able to view the list of past radiographs. Double clicking to open up images would be nice.
+Tests:
+	- Try viewing the radiography list of a patient without a radiography history
+	- Try viewing the radiography list of a patient without an extensive radiography history
+	- Try adding a radiography
 
 ID2.0.8:I want to be able to view patient vaccination history and add if necessary 
    - Description/Details:
      As a vet I want to be able to view a patient's vaccination history through a scrollable list. The list contains things such as vaccine history- where in body, by who as well as date, time, as well as enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment.
+Tests:
+	- Try viewing the vaccination list of a patient without a vaccination history
+	- Try viewing the vaccination list of a patient without an extensive vaccination history
+	- Try adding a vaccination
 
 ID2.0.9: I want to be able to log any communication with the client
     - Description/Details
       As a vet, I want to be able to select a client and track all communications I have with a client. After forums are finalized I can click add note and track the communications
+Tests:
+	- Try adding a communication log
+	- Try adding a blank communication
+	- Try finalizing a log
+	- Try adding a note to a log
 
 *** Checkup Forum 
 /Must Have:/
 
-ID3.0.0: I want to be add new medical history entry.
+ID3.0.0: I want to be able add new medical history entry.
    - Description/Details:
      As a vet I want to be able to be able to click +NEW, and open up a new set of notes for a day according to the template. The template should have a checkbox of multiple things that they can click on and check off. It should have multiple sections for notes, extra things, take home messages, meds. Add the following info to the record of an annual health exam: body condition score, dental score, heart rate, temperature, body condition scale, weight record dietary information, including prescription and non prescription diets. I also want to be able to record recommended changes to diet, the drug/treatment prescribed, if a drug/treatment is prescribed, nutritional, alternative treatment, prescriptions, and examination findings.
+Tests:
+	- Try adding a complete medical history entry
+	- Try adding an unsigned medical history entry
 
-
-ID3.0.1: I want to be add a signature at the end
+ID3.0.1: I want to be able add a signature at the end
    - Description/Details:
      As a vet, I want to be able to sign off on what I've written on and it has to be signed before I'm allowed to close the document.
+Tests:
+	- Try adding a signature
+	- Try adding a blank signature
 
 ID3.0.2: I want to have the medical history entry auto finalized after 2 hours(?).
    - Description/Details:
      After two hours of opening the notes, I need the notes to auto finalize it so that no one is able to tamper with any of the information inside. The only thing that I'll be able to do is print the sheet. 
+Tests:
+	- Try editing the entry before it is finalized
+	- Try editing the entry after it is finalized
 
-ID3.0.3: I want to be add new side notes after the medical history entry.
+ID3.0.3: I want to be able add new side notes after the medical history entry.
    - Description/Details:
      After the notes have been finalized, if I want to add new notes, then I should be allowed to add side notes and sign them with my initials so that everyone can see the note.
+Tests:
+	- Try adding a side note
+	- Try adding a blank side note
+	- Try adding many notes
 
 ID3.0.4: I want to be able to record the follow up instructions given for a patient
     - Description/Details:
@@ -140,6 +184,9 @@ ID4.0.0: I want to be able to view scheduled appointments
 ID4.0.1: I want to be able to schedule an appointment
    - Description/Details:
      I log into the system, and go to the schedule tab. I click "Schedule new appointment",I assign a date and time, and assign a client.I assign a location, and click confirm appointment.
+Tests: 
+	- Try scheduling an appointment
+	- Try scheduling a blank appointment
 
 *** Human Resources
 /Must Have:/
@@ -147,6 +194,10 @@ ID4.0.1: I want to be able to schedule an appointment
 ID5.0.0: I want to be able to search for contact information of AHAS staff members.
    - Description/Details:
      As a user, I want to be able to search for the contact information of Veterinarians, Volunteers, and Labs or Supply companies.
+Tests:
+	- Try searching with a full name
+	- Try searching for some one who isn't in the database
+	- Try searching using a partial name
 
 ID5.0.1: I want to be able to view the contact information of AHAS staff members.
    - Description/Details:
@@ -170,8 +221,12 @@ ID7.0.0: I want to be able to login with a username and password
 
    - Description/Details: 
      I can log in with my intended username and password and access the files. I should be able to change the password. If I do not have an account then an account can be made. 
+Tests: 
+	- Try login in
+	- Try login in with the wrong password
+	- Try login in with the wrong username
 
-*** I dont know where to put these
+*** I don't know where to put these
   
 
 25) I want to be able to create new consent forms for a client
