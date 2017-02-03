@@ -13,3 +13,7 @@ We chose Postgresql because it is an open source database that has great support
 ** Bootstrap/Sass: 
 
 We chose Bootstrap for our CSS framework as it is a popular CSS framework that many front end or full stack developers will have experience in. As well, it makes developing good look UI easy.
+
+** Ember.js
+
+We chose Ember for our JavaScript framework as it integrates nicely with a Ruby on Rails server. It is also has it's own testing suite and doesn't require other client side frameworks should we implement a Model-View-Controller or a Model-View-Viewmodel framework. 
