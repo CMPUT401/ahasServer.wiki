@@ -84,6 +84,9 @@ Tests:
 ID2.0.3: I want to be able to put and view pictures of the patient
    - Description:
      I want to be able to put and view the pictures of the patient when visiting the Patient information page.
+Tests:
+	- Try uploading a picture
+	- Try viewing the picture
 
 ID2.0.4: I want to be able to view patient history
    - Description/Details:
