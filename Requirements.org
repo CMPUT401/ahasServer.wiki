@@ -37,8 +37,7 @@ ID1.1.1: I want to be able to search for a client through a client only search
    - Description/Details:  
      I want to have a search bar where I can find the client through either their first name, last name, or phone number. Once that information is entered, I will be able to click on their name and access their information.
 Tests:
-
-	-Try it with a patient's name instead
+	- Try it with a patient's name instead
 	- Try it with an empty client name
 	- Try it with a full name
 	- Try it with a partial name
@@ -47,8 +46,7 @@ ID1.1.2: I want to be able to search for a patient through a patient only search
    - Description/Details:  
      I want to have a search bar where I can find the patient through either their first name or last name. Once that information is entered, I will be able to click on their name and access their information.
 Tests:
-
-	-Try it with a client's name instead
+	- Try it with a client's name instead
 	- Try it with an empty patient name
 	- Try it with a full name
 	- Try it with a partial name
@@ -57,7 +55,6 @@ ID1.1.3: I want a scroll able list to search for a patient or client
    - Description/Details:  
      I want to have a scroll able list where I can scroll through and select the patient or client that I want.
 Tests:
-
 	- Try it with a list that's too small to scroll through
 	- Try it with a very large list
 
