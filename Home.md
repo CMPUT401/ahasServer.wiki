@@ -10,5 +10,6 @@ Welcome to the ahas wiki!
    - [Connected Component View](https://github.com/CMPUT401/ahas/raw/master/docs/ConnectedComponent.jpg)
    - [Justification for choices](https://github.com/CMPUT401/ahas/wiki/Technological-Choices)
    - [UI design](https://github.com/CMPUT401/ahas/wiki/UI)
+
 3. Project Management Plan
    - [PDF](https://drive.google.com/file/d/0B7jeKgvbVA4DcHQxQlROSXVSN28/view)
