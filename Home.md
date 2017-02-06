@@ -1,5 +1,9 @@
 Welcome to the ahas wiki!
 
+## Project Overview
+
+This app is designed to serve as an EMR for the Nonprofit organization AHAS. The EMR will serve to replace their current PMR system, and will provide flexibility, organization and ease of use to the individuals at AHAS. The system will allow users to schedule appointments, store information about clients and patients and record information about visits between patients and vets. The individuals using the system will be the volunteers with the AHAS organization.
+
 ## Sprint 1
 
 1. Requirements Documentation
