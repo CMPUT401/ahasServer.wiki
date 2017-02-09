@@ -1,4 +1,5 @@
 Example documentation: https://developer.github.com/v3/
 * Routes
-
-** POST | Unprotected | '/api/signup
+** Protected routes
+Any route that is protected, will need to include a JWT authorization header
+** POST | Unprotected | '/api/signup'
