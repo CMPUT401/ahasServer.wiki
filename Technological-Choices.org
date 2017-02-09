@@ -17,3 +17,6 @@ We chose Bootstrap for our CSS framework as it is a popular CSS framework that m
 ** Ember.js
 
 We chose Ember for our JavaScript framework as it integrates nicely with a Ruby on Rails server. It is also has it's own testing suite and doesn't require other client side frameworks should we implement a Model-View-Controller or a Model-View-Viewmodel framework. 
+
+* Authentication Framework
+** JWTs
