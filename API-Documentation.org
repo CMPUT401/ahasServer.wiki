@@ -1,4 +1,4 @@
 Example documentation: https://developer.github.com/v3/
 * Routes
 
-** POST | '/api/signup
+** POST | Unprotected | '/api/signup
