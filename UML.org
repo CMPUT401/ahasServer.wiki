@@ -1,2 +1,6 @@
 ** Connected Component
 [[https://github.com/CMPUT401/ahas/blob/master/docs/ConnectedComponent.jpg]]
+
+[[https://drive.google.com/file/d/1mkbeLFxva-bsEGk3dAuciR2YCMDgUmR41A/view?usp=sharing]]
+
+[[https://drive.google.com/file/d/1p9nuBQzqRYunKuxXUljcctFd_KtuVBCmzw/view?usp=sharing]]
