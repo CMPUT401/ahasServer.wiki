@@ -7,3 +7,8 @@
 - Kristy 
 - sprint2: ID7.0.0 (login) and ID5.0.0 (search for AHAS staff contact info)
 - sprint3: ID5.0.1, ID3.0.0, ID3.0.1, ID3.0.2
+
+
+- Marco
+- sprint2: ID1.0.0 (or 1.1.1 ?) (search client) ID1.0.1 (new client)
+- sprint3: ID1.1.0 (preview client info) ID4.0.0 (view appointments) ID4.0.1 (schedule appointments) ID2.0.4 (view patient history)
