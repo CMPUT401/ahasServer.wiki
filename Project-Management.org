@@ -1,3 +1,9 @@
 * Files
 - PDF: [[https://drive.google.com/file/d/0B7jeKgvbVA4DcHQxQlROSXVSN28/view?usp=sharing][click here]]
 - Microsoft Project: [[https://drive.google.com/file/d/0B7jeKgvbVA4DdUNPQm1uRk05Z3M/view?usp=sharing][click here]]
+
+* Quick Overview
+
+- Kristy 
+- sprint2: ID7.0.0 (login) and ID5.0.0 (search for AHAS staff contact info)
+- sprint3: ID5.0.1, ID3.0.0, ID3.0.1, ID3.0.2
