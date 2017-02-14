@@ -11,4 +11,4 @@
 
 - Marco
 - sprint2: ID1.0.0 (or 1.1.1 ?) (search client) ID1.0.1 (new client)
-- sprint3: ID1.1.0 (preview client info) ID4.0.0 (view appointments) ID4.0.1 (schedule appointments) ID2.0.4 (view patient history)
+- sprint3: ID1.1.0 (preview client info), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history)
