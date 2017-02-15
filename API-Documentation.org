@@ -4,7 +4,9 @@ Example documentation: https://developer.github.com/v3/
 ** Protected routes
 Any route that is protected, will need to include a JWT in the header
 The header needs to follow the format
+
 "Authorization": "Bearer " + JWT
+
 Example:
 
 #+BEGIN_SRC
