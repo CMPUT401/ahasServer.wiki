@@ -7,10 +7,10 @@ Any route that is protected, will need to include a JWT authorization header
 Request: 
 
 #+BEGIN_SRC javascript
-{ user: 
+{ "user": 
     {
-        email: 'some email',
-        password: 'some password'
+        "email": "some email",
+        "password": "some password"
     }
 }
 #+END_SRC
@@ -27,10 +27,10 @@ HTTP Status: 201
 *** Request: 
 
 #+BEGIN_SRC javascript
-{ user: 
+{ "user": 
     {
-        email: 'some email',
-        password: 'some password'
+        "email": "some email",
+        "password": "some password"
     }
 }
 #+END_SRC
