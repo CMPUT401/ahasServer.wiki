@@ -7,11 +7,14 @@ Any route that is protected, will need to include a JWT authorization header
 Request: 
 
 #+BEGIN_SRC javascript
-{ "user": 
-    {
-        "email": "some email",
-        "password": "some password"
-    }
+
+{"user": 
+     { 
+      name: "Mackenzie Bligh",
+      email: "bligh@ualberta.ca",
+      password: "bazfoobar",
+      password_confirmation: "bazfoobar" 
+     }
 }
 #+END_SRC
 
