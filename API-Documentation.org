@@ -103,6 +103,8 @@ Success:
 {"success": "true"}
 #+END_SRC
 
+Failure:
+HTTP Status 5XX
 #+BEGIN_SRC javascript
 {
     "success": "false"
