@@ -20,3 +20,4 @@ We chose Ember for our JavaScript framework as it integrates nicely with a Ruby 
 
 * Authentication Framework
 ** JWTs
+We chose to use JSON web tokens over a cookie system to store session data, because it's a simple and platform neutral way to store and transmit session information. This has some drawbacks such as, the JWT aside from the signature is just Base64 encoded. This means anyone can read the session information. It has the benefit, that because it's just a string it is something that can be stored in a header and transferred back and fourth, meaning the platform is not required to have any knowledge of what a cookie is.
