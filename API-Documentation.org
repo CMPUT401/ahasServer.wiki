@@ -73,7 +73,7 @@ HTTP Status: 201
 Failure:
 HTTP Status 404
 
-** POST | Unprotected | '/api/patients'
+** POST | Protected | '/api/patients'
 *** Request: 
 
 #+BEGIN_SRC javascript
@@ -110,3 +110,27 @@ HTTP Status 5XX
     "success": "false"
     "errors": [....] // a list of errors with the request
 }
+
+
+** POST | Protected | '/api/patients/{id}'
+*** Request: 
+
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+    "patient": 
+        { 
+            "client": "client id",
+            "species": "cat",
+            "name": "Chairman Meow",
+            "age": 17,
+            "gender": "Male",
+            "colour": "Red",
+            "tattoo": 197265,
+            "microchip": nil,
+            "reproductive_status": "Spade"
+        }
+}
+
+#+END_SRC
