@@ -2,7 +2,13 @@ Example documentation: https://developer.github.com/v3/
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
 ** Protected routes
-Any route that is protected, will need to include a JWT authorization header
+Any route that is protected, will need to include a JWT in the header
+The header needs to follow the format
+"Authorization": "Bearer " + JWT
+Example:
+
+="Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"=
+
 ** POST | Unprotected | '/api/signup'
 *** Request: 
 
