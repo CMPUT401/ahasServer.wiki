@@ -15,4 +15,4 @@
 
 - Eric
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view)
-- sprint3: ID 3.0.0 (med history), ID3.0.3, ID 3.0.4(side notes), 1.1.2 (patient only search)
+- sprint3: ID4.0.0  (med history), ID3.0.3, ID 3.0.4(side notes), 1.1.2 (patient only search)
