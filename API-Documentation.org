@@ -34,11 +34,12 @@ Example:
 
 HTTP Status: 201
 
+Failure: 
 #+BEGIN_SRC javascript
 {"success": "true"}
 #+END_SRC
 
-*** Response:
+Success:
 
 HTTP Status: 5XX
 
