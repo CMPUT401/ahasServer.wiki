@@ -136,6 +136,22 @@ Tests:
 	- Try finalizing a log
 	- Try adding a note to a log
 
+ID2.0.10 I want to be able to set alerts for a patient
+    - Description/Details
+      As a vet, I want to be able to add alerts to the patient file that communicate key or important information about a patient. This information might be something like "Patient needs to be muzzled" or "Patient has reactions to rabies vaccine"
+Tests:
+       - Try adding an alert
+       - Try adding a blank alert
+       - Try navigating away form alerts and navigating back
+
+ID2.0.11 I want to be able to view any alerts for a patient
+     - Description/Details:
+       As a vet, I want to be able to notified of alerts for a patient when I view their files. I should have access to the alerts at any point while on the patient file.
+Tests: 
+       - Try adding an alert
+       - Try going to the patient file and seeing if an alert pops up
+       - Try going to the patient file and seeing if you can manually view alerts
+
 *** Checkup Forum 
 /Must Have:/
 
@@ -153,7 +169,7 @@ Tests:
 	- Try adding a signature
 	- Try adding a blank signature
 
-ID3.0.2: I want to have the medical history entry auto finalized after 2 hours(?).
+ID3.0.2: I want to have the medical history entry auto finalized at the end of the current day(?).
    - Description/Details:
      After two hours of opening the notes, I need the notes to auto finalize it so that no one is able to tamper with any of the information inside. The only thing that I'll be able to do is print the sheet. 
 Tests:
