@@ -110,7 +110,7 @@ HTTP Status 5XX
     "success": "false"
     "errors": [....] // a list of errors with the request
 }
-
+#+END_SRC
 
 ** POST | Protected | '/api/patients/{id}'
 *** Request: 
@@ -133,4 +133,14 @@ HTTP Status 5XX
         }
 }
 
+#+END_SRC
+
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
 #+END_SRC
