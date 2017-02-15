@@ -4,3 +4,20 @@ Example documentation: https://developer.github.com/v3/
 ** Protected routes
 Any route that is protected, will need to include a JWT authorization header
 ** POST | Unprotected | '/api/signup'
+Request: 
+
+#+BEGIN_SRC javascript
+{ user: 
+    {
+        email: 'some email',
+        password: 'some password'
+    }
+}
+#+END_SRC
+
+Response:
+
+#+BEGIN_SRC javascript
+201 Created
+{"jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
+#+END_SRC
