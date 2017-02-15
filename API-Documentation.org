@@ -73,4 +73,38 @@ HTTP Status: 201
 Failure:
 HTTP Status 404
 
+** POST | Unprotected | '/api/signup'
+*** Request: 
 
+#+BEGIN_SRC javascript
+
+{
+    "patient": 
+        { 
+            "client": "client id",
+            "species": "cat",
+            "name": "Chairman Meow",
+            "age": 17,
+            "gender": "Male",
+            "colour": "Red",
+            "tattoo": 197265,
+            "microchip": nil,
+            "reproductive_status": "Spade"
+        }
+}
+#+END_SRC
+
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{"success": "true"}
+#+END_SRC
+
+#+BEGIN_SRC javascript
+{
+    "success": "false"
+    "errors": [....] // a list of errors with the request
+}
