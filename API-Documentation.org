@@ -10,10 +10,10 @@ Request:
 
 {"user": 
      { 
-      name: "Mackenzie Bligh",
-      email: "bligh@ualberta.ca",
-      password: "bazfoobar",
-      password_confirmation: "bazfoobar" 
+      "name": "User McUser",
+      "email": "user@example.com",
+      "password": "bazfoobar",
+      "password_confirmation": "bazfoobar" 
      }
 }
 #+END_SRC
