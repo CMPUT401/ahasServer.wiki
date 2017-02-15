@@ -7,7 +7,9 @@ The header needs to follow the format
 "Authorization": "Bearer " + JWT
 Example:
 
-="Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"=
+#+BEGIN_SRC
+"Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"
+#+END_SRC
 
 ** POST | Unprotected | '/api/signup'
 *** Request: 
