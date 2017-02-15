@@ -1,7 +1,7 @@
 Example documentation: https://developer.github.com/v3/
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
-** Protected routes
+*** Protected routes
 Any route that is protected, will need to include a JWT in the header
 
 The header needs to follow the format:
