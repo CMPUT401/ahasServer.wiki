@@ -17,7 +17,32 @@ Request:
 
 Response:
 
+HTTP Status: 201
+
 #+BEGIN_SRC javascript
-201 Created
 {"jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
 #+END_SRC
+
+** POST | Unprotected | '/api/user_token' or '/api/login'
+*** Request: 
+
+#+BEGIN_SRC javascript
+{ user: 
+    {
+        email: 'some email',
+        password: 'some password'
+    }
+}
+#+END_SRC
+
+*** Response:
+Success:
+HTTP Status: 201
+
+#+BEGIN_SRC javascript
+{"jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
+
+Failure:
+HTTP Status 404
+#+END_SRC
+
