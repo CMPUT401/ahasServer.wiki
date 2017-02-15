@@ -41,8 +41,9 @@ HTTP Status: 201
 
 #+BEGIN_SRC javascript
 {"jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
+#+END_SRC
 
 Failure:
 HTTP Status 404
-#+END_SRC
+
 
