@@ -114,7 +114,9 @@ HTTP Status 5XX
 
 ** POST | Protected | '/api/patients/{id}'
 *** Request: 
+Success:
 
+HTTP Status 200
 #+BEGIN_SRC javascript
 
 {
