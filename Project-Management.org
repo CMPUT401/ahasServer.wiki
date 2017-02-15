@@ -6,7 +6,7 @@
 
 - Kristy 
 - sprint2: ID7.0.0 (login) and ID5.0.0 (search for AHAS staff contact info)
-- sprint3: ID5.0.1, ID3.0.0, ID3.0.1, ID3.0.2
+- sprint3: ID5.0.1 (view the contact information of AHAS staff), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID2.0.8 (view patient vaccination history)
 
 
 - Marco
