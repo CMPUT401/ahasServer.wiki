@@ -2,7 +2,7 @@ Installation and set-up instructions can be found at https://www.npmjs.com/packa
 
 Here is an example of a POST request
 in the controller:
-``` JavaScript
+``` 
 import Ember from 'ember';
 
 export default Ember.Controller.extend({
