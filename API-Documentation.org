@@ -112,7 +112,7 @@ HTTP Status 5XX
 }
 #+END_SRC
 
-** POST | Protected | '/api/patients/{id}'
+** GET | Protected | '/api/patients/{id}'
 *** Request: 
 Success:
 
