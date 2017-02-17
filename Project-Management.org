@@ -5,8 +5,8 @@
 * Quick Overview
 
 - Kristy 
-- sprint2: ID7.0.0 (login) and ID5.0.0 (search for AHAS staff contact info)
-- sprint3: ID5.0.1 (view the contact information of AHAS staff), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID2.0.8 (view patient vaccination history)
+- sprint2: ID5.0.0 (search for AHAS staff contact info) and ID7.0.0 (login)
+- sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.1 (view the contact information of AHAS staff)
 
 
 - Marco
@@ -15,13 +15,13 @@
 
 - Eric
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view)
-- sprint3: ID4.0.0  (med history), ID3.0.3, ID 3.0.4(side notes), 1.1.2 (patient only search), ID 4.0.1
+- sprint3: 1.1.2 (patient only search), ID3.0.3, ID 3.0.4(side notes), ID 4.0.1, ID4.0.0  (med history)
 
 - Justin
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view),ID7.0.0 (login)
-- sprint3: ID3.0.0 (add new medical history entry), ID5.0.1 (view the contact information of AHAS staff), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history), ID4.0.0  (med history), 1.1.2 (patient only search)
+- sprint3: ID1.1.2 (patient only search), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history), ID3.0.0 (add new medical history entry), ID4.0.0  (med history), ID5.0.1 (view the contact information of AHAS staff)
 
 
 - Mackenzie 
 - sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
-- sprint3: ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID2.0.8 (view patient vaccination history), ID1.1.0 (preview client info), ID3.0.3, ID 3.0.4(side notes),  ID 4.0.1
+- sprint3: ID1.1.0 (preview client info), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID2.0.8 (view patient vaccination history), ID3.0.3, ID 3.0.4(side notes),  ID 4.0.1
