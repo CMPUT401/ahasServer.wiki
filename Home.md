@@ -35,4 +35,4 @@ This app is designed to serve as an EMR for the Nonprofit organization AHAS. The
 
 
 3. Project Management Plan
-   - 
+   - [PDF](https://drive.google.com/file/d/0B7jeKgvbVA4DcHQxQlROSXVSN28/view)
