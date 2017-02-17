@@ -28,5 +28,9 @@
 - ID5.0.0: I want to be able to search for contact information of AHAS staff members.
 - ID5.0.1: I want to be able to view the contact information of AHAS staff members.
 - ID7.0.0: I want to be able to login with a username and password
+- ID8.0.0: I want to be able to invite users to create an account
+- ID8.0.1: I want to be able to delete users
+- ID8.1.0: I want to be able to add volunteers to the system.
+- ID8.1.1: I want to be able to delete volunteers from our system.
 
-total = 28
+total = 32
