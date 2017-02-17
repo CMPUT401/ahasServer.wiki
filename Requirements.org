@@ -245,6 +245,43 @@ Tests:
 	- Try login in with the wrong password
 	- Try login in with the wrong username
 
+*** Admin
+** As an admin (only)
+/Must Have:/
+ 
+ID8.0.0: I want to be able to invite users to create an account 
+
+ - Description/Details: 
+   As a user with admin privileges I want to be able to invite people to create an account on our system. 
+
+Tests: 
+        - try inviting someone
+
+ID8.0.1: I want to be able to delete users
+
+ - Description/Details: 
+   As a user with admin privileges I want to be able to delete users. If the individual no longer volunteers with ahas we will not want their account to remain active. 
+
+Tests: 
+        - try deleting a user
+
+ID8.1.0: I want to be able to add volunteers to the system. 
+
+ - Description/Details: 
+   As a user with admin privileges I want to be able to add volunteers to our system. This is a prerequisite for being able to view volunteers in the system. 
+
+Tests: 
+        - try adding volunteer with all necessary info
+        - try adding volunteer without all necessary info
+
+ID8.1.1: I want to be able to delete volunteers from our system.
+
+ - Description/Details: 
+   As a user with admin privileges I want to be able to remove old contacts, if a person no longer volunteers with ahas. 
+
+Tests: 
+        - try deleting volunteer
+
 *** I don't know where to put these
   
 
