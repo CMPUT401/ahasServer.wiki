@@ -4,7 +4,7 @@
 
 * Quick Overview
 
-** Note: Our minimum viable product includes the listed user stories **
+** Note: Our minimum viable product includes the listed user stories 
 
 - Kristy 
 - sprint2: ID5.0.0 (search for AHAS staff contact info) and ID7.0.0 (login)
