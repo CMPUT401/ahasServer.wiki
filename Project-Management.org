@@ -1,6 +1,6 @@
 * Files
-- PDF: [[https://drive.google.com/file/d/0B7jeKgvbVA4DcHQxQlROSXVSN28/view?usp=sharing][click here]]
-- Microsoft Project: [[https://drive.google.com/file/d/0B7jeKgvbVA4DdUNPQm1uRk05Z3M/view?usp=sharing][click here]]
+- PDF: [[https://drive.google.com/open?id=0B7jeKgvbVA4Dcy1SbWR0aUZMTEU][click here]]
+- Microsoft Project: [[https://drive.google.com/file/d/0B7jeKgvbVA4DaVZyT3UzcjAzc0E/view?usp=sharing][click here]]
 
 * Quick Overview
 
@@ -26,4 +26,4 @@
 
 - Mackenzie 
 - sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
-- sprint3: ID1.1.0 (preview client info), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID2.0.8 (view patient vaccination history), ID3.0.3, ID 3.0.4(side notes),  ID 4.0.1
+- sprint3: ID1.1.0 (preview client info), ID2.0.8 (view patient vaccination history), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID3.0.3, ID 3.0.4(side notes), ID 4.0.1
