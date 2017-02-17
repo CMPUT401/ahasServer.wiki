@@ -24,6 +24,7 @@ This app is designed to serve as an EMR for the Nonprofit organization AHAS. The
 1. Requirements Documentation
    - [User Stories](https://github.com/CMPUT401/ahas/wiki/Requirements)
    - [Project tracker](https://github.com/CMPUT401/ahas/projects/1)
+   - [Features of MVP](https://github.com/CMPUT401/vettr_server/wiki/Minimum-viable-product)
 
 2. Design Document
    - [Connected Component View](https://github.com/CMPUT401/ahas/raw/master/docs/ConnectedComponent.jpg)
