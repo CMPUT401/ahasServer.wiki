@@ -1,4 +1,4 @@
-** Minimum user stories to complete:
+** Minimum user stories to complete :
 
 - ID1.0.0: I want to be able to search for a client through a search bar
 - ID1.0.1: I want to be able to add new client information
