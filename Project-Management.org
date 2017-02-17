@@ -7,7 +7,7 @@
 ** Note: Our minimum viable product includes the listed user stories 
 
 - Kristy 
-- sprint2:  --ID7.0.0 (login)-- , ID5.0.1 (view the contact information of AHAS staff)
+- sprint2:  ~~ID7.0.0 (login)~~ , ID5.0.1 (view the contact information of AHAS staff)
 - sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.0 (search for AHAS staff contact info)
 
 
