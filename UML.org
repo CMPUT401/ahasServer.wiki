@@ -9,6 +9,8 @@
 
 [[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramPatientInteraction.jpg]]
 
+[[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramCalenderInteraction.jpg]]
+
 [[https://drive.google.com/file/d/1mkbeLFxva-bsEGk3dAuciR2YCMDgUmR41A/view?usp=sharing]]
 
 [[https://drive.google.com/file/d/1p9nuBQzqRYunKuxXUljcctFd_KtuVBCmzw/view?usp=sharing]]
