@@ -36,9 +36,12 @@ This app is designed to serve as an EMR for the Nonprofit organization AHAS. The
 
 3. Project Management Plan
    - [PDF](https://drive.google.com/file/d/0B7jeKgvbVA4DcHQxQlROSXVSN28/view)
+
 4. Demo
    - [Vettr](http://chivalrous-rock.surge.sh/)
+
 5. Cloning repos
+
 `git clone git@github.com:CMPUT401/vettr_server.git`
 
 `git clone git@github.com:CMPUT401/vettr_web.git`
