@@ -29,7 +29,7 @@ This app is designed to serve as an EMR for the Nonprofit organization AHAS. The
    - [Connected Component View](https://github.com/CMPUT401/ahas/raw/master/docs/ConnectedComponent.jpg)
    - [Justification for choices](https://github.com/CMPUT401/ahas/wiki/Technological-Choices)
    - [UI design](https://github.com/CMPUT401/ahas/wiki/UI)
-   - [Sequence Diagrams](https://github.com/CMPUT401/vettr_server/wiki/UML#)
+   - [Sequence Diagrams](https://github.com/CMPUT401/vettr_server/wiki/UML#sequence-diagrams)
    - [Class Diagrams] (https://github.com/CMPUT401/vettr_server/wiki/UML#uml)
 
 
