@@ -146,3 +146,39 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
+
+
+** GET | Protected | '/api/client/{id}'
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+    "patient": 
+        { 
+            "client": "client id",
+            "species": "cat",
+            "name": "Chairman Meow",
+            "age": 17,
+            "gender": "Male",
+            "colour": "Red",
+            "tattoo": 197265,
+            "microchip": nil,
+            "reproductive_status": "Spade"
+        }
+}
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
