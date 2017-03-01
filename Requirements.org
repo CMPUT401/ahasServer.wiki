@@ -282,18 +282,5 @@ ID8.1.1: I want to be able to delete volunteers from our system.
 Tests: 
         - try deleting volunteer
 
-*** I don't know where to put these
-  
-
-25) I want to be able to create new consent forms for a client
-    - Description
-      Once I have selected a patient I want to be able to create a new consent form. When I create this consent
-      form I should be able to list what a client is consenting to. Once I have listed what the client will consent
-      to, the client and I should be able to sign the consent form.
-     
-26) As a Vet, I want to be able to view past consent forms for a client
-    - Description
-      Once I have selected a patient I should be able to access previous consent forms the client has signed for the patient.
-
 
 
