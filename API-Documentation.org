@@ -157,17 +157,15 @@ HTTP Status 200
 
 {
     "success": true,
-    "patient": 
-        { 
-            "client": "client id",
-            "species": "cat",
-            "name": "Chairman Meow",
-            "age": 17,
-            "gender": "Male",
-            "colour": "Red",
-            "tattoo": 197265,
-            "microchip": nil,
-            "reproductive_status": "Spade"
+    "client": 
+        {
+        "name": "Justin Barclay"
+        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
+        "phoneNumber": "7805555555"
+        "email": "fakejustin@ualberta.ca"
+        "licos": "123456"
+        "socialAssistance": "76543"
+        "pets": "12404"
         }
 }
 
