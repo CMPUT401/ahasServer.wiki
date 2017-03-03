@@ -219,7 +219,7 @@ HTTP Status 500
 
 
 
-** Post | Protected | '/api/contact'
+** Get | Protected | '/api/contact/{id}'
 *** Request:
 Success:
 
