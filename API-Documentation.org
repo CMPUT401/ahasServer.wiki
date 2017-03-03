@@ -186,15 +186,15 @@ HTTP Status 404
 *** Request: 
 #+BEGIN_SRC javascript
 {
-  "contact": {
-      "name": "Justin Barclay"
-      "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-      "phoneNumber": "7805555555",
-      "email": "fakejustin@ualberta.ca"
-      "phone_number": "555-555-5555",
-      "fax_number": "555-555-5556",
-      "contact_type": "Veterinarian"
-  }
+  "contact": 
+   {
+     "name": "Justin Barclay",
+     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
+     "email": "fakejustin@ualberta.ca",
+     "phone_number": "555-555-5555",
+     "fax_number": "555-555-5556",
+     "contact_type": "Veterinarian"
+   }
 }
 
 #+END_SRC
