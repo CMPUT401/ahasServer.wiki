@@ -185,6 +185,7 @@ HTTP Status 404
 ** Post | Protected | '/api/contact'
 *** Request: 
 #+BEGIN_SRC javascript
+Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
 {
   "contact": 
    {
