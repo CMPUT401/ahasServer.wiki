@@ -7,7 +7,7 @@
 ** Sequence Diagrams
 [[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramClientList.jpg]]
 
-[[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramPatientInteraction.jpg]]
+[[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramPatientInteraction2.jpg]]
 
 [[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramCalenderInteraction.jpg]]
 
