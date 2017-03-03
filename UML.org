@@ -2,7 +2,7 @@
 [[https://github.com/CMPUT401/ahas/blob/master/docs/ConnectedComponent.jpg]]
 
 ** UML
-[[https://github.com/CMPUT401/vettr_server/blob/master/docs/AHASUML.jpg]]
+[[https://github.com/CMPUT401/vettr_server/blob/master/docs/AHASUMLWhyWontYouUploadThis.jpg]]
 
 ** Sequence Diagrams
 [[https://github.com/CMPUT401/vettr_server/blob/master/docs/SequenceDiagramClientList.jpg]]
