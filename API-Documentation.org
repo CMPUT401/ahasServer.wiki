@@ -182,7 +182,7 @@ HTTP Status 404
 #+END_SRC
 
 
-** Post | Protected | '/api/contact/'
+** Post | Protected | '/api/contact'
 *** Request: 
 #+BEGIN_SRC javascript
 {
@@ -207,7 +207,7 @@ HTTP Status 201
 }
 #+END_SRC
 Failure:
-HTTP Status 404
+HTTP Status 500
 
 #+BEGIN_SRC
 { 
