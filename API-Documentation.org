@@ -262,3 +262,15 @@ HTTP Status 200
   "patients": [ { "name": "Chairman Meow, "id": 1}...]
 }
 #+END_SRC
+
+** GET | Protected | '/api/contacts'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "patients": [ { "first_name": "Justin", "last_name": "Barclay", "id": 1}...]
+}
+#+END_SRC
