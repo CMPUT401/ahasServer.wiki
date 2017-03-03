@@ -259,11 +259,6 @@ HTTP Status 200
 #+BEGIN_SRC
 {
   "success": "true"
-  "patients": [
-   {
-     "name": "Chairman Meow,
-     "id": 1
-   }
-   ]
+  "patients": [ { "name": "Chairman Meow, "id": 1}...]
 }
 #+END_SRC
