@@ -182,7 +182,7 @@ HTTP Status 404
 #+END_SRC
 
 
-** Post | Protected | '/api/contact'
+** POST | Protected | '/api/contact'
 *** Request: 
 Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
 #+BEGIN_SRC javascript
@@ -219,7 +219,7 @@ HTTP Status 500
 
 
 
-** Get | Protected | '/api/contact/{id}'
+** GET | Protected | '/api/contact/{id}'
 *** Request:
 Success:
 
