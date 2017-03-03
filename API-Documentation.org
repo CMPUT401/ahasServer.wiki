@@ -189,7 +189,8 @@ Please note that contact_type must be one of the following strings "Veterinarian
 {
   "contact": 
    {
-     "name": "Justin Barclay",
+     "first_name": "Justin 
+     "last_name": "Barclay",
      "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
      "email": "fakejustin@ualberta.ca",
      "phone_number": "555-555-5555",
@@ -229,7 +230,8 @@ HTTP Status 200
   "success": "true"
   "contact": 
    {
-     "name": "Justin Barclay",
+     "first_name": "Justin",
+     "last_name": "Barclay"
      "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
      "email": "fakejustin@ualberta.ca",
      "phone_number": "555-555-5555",
