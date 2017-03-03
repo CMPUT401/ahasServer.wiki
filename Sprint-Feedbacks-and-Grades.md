@@ -9,3 +9,25 @@ Please keep in mind that What we expect for project management is a clean and ac
 - Software Design [15/15]
 - UI Design [20/20]
 - Project Management [20/20]
+
+### Sprint 2 [85/100]
+
+- Requirement [20/20]
+
+  - The team has addressed all feedback from previous sprints and added a couple requirements with tests. Requirements are now finalized.
+
+- Software Design [15/20]
+
+  - The team has delivered 5 sequence diagrams for client list, patient interaction, calendar interaction, contact info, and login. Class diagram seems to have no problems except that it is missing the types of relationships between entities. 
+
+- UI Design [20/25]
+
+  - The team has not changed the storyboard. It was already finalized and complete. UI for the stories that were implemented still needs work in future.
+
+- Code [10/15]
+
+  - The team has promised 6 stories. Backend for all the stories are complete. 3 of the stories are missing front end. So in summary the team has completed 3 stories with integration and unit tests. Also two of the stories are acceptance tested. (Total of 86, 9 fails)
+
+- Project Management [20/20]
+
+  - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
