@@ -182,14 +182,14 @@ HTTP Status 404
 #+END_SRC
 
 
-** POST | Protected | '/api/contact'
+** POST | Protected | '/api/contacts'
 *** Request: 
 Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
 #+BEGIN_SRC javascript
 {
   "contact": 
    {
-     "first_name": "Justin 
+     "first_name": "Justin" 
      "last_name": "Barclay",
      "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
      "email": "fakejustin@ualberta.ca",
@@ -220,7 +220,7 @@ HTTP Status 500
 
 
 
-** GET | Protected | '/api/contact/{id}'
+** GET | Protected | '/api/contacts/{id}'
 *** Request:
 Success:
 
@@ -247,5 +247,23 @@ HTTP Status 404
 { 
     "success": false,
     "errors": [....] // list of errors
+}
+#+END_SRC
+
+
+** GET | Protected | '/api/patients'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "patients": [
+   {
+     "name": "Chairman Meow,
+     "id": 1
+   }
+   ]
 }
 #+END_SRC
