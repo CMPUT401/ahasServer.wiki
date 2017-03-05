@@ -159,7 +159,8 @@ HTTP Status 200
     "success": true,
     "client": 
         {
-        "name": "Justin Barclay"
+        "firstName": "Justin"
+        "lastName": "Barclay"
         "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
         "phoneNumber": "7805555555"
         "email": "fakejustin@ualberta.ca"
@@ -174,12 +175,79 @@ HTTP Status 200
 Failure:
 HTTP Status 404
 
+** GET | Protected | '/api/client/{id}'
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+    "client": 
+        {
+        "firstName": "Justin"
+        "lastName": "Barclay"
+        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
+        "phoneNumber": "7805555555"
+        "email": "fakejustin@ualberta.ca"
+        "licos": "123456"
+        "socialAssistance": "76543"
+        "pets": "12404"
+        }
+}
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
 #+BEGIN_SRC
 { 
     "success": false,
     "errors": [....] // list of errors
 }
 #+END_SRC
+
+** POST | Protected | '/api/client'
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+    "client": 
+        {
+        "firstName": "Justin"
+        "lastName": "Barclay"
+        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
+        "phoneNumber": "7805555555"
+        "email": "fakejustin@ualberta.ca"
+        "licos": "123456"
+        "socialAssistance": "76543"
+        "pets": "12404"
+        "alternativeContactFirstName": "John"
+        "alternativeContactLastName": "Wick"
+        "alternativeContactPhoneNumber": "17809904957"
+        "alternativeContactAddress": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
+        "notes": "His dog is super bitey"
+        "alternativeContact2ndPhone": "7804737373"
+        }
+}
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+
+
 
 
 ** POST | Protected | '/api/contacts'
