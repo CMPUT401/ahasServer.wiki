@@ -343,7 +343,7 @@ HTTP Status 200
 }
 #+END_SRC
 
-** POST | Protected | '/api/medical_records'
+** POST | Protected | '/api/patients/{patient_id}/medical_records'
 *** Request: 
 #+BEGIN_SRC javascript
 {
@@ -408,7 +408,7 @@ HTTP Status 201
 }
 #+END_SRC
 
-** GET | Protected | '/api/medical_record/{id}'
+** GET | Protected | '/api/patients/{patient_id}/medical_record/{id}'
 *** Request:
 Success:
 
@@ -417,6 +417,7 @@ HTTP Status 200
 {
     "success": "true",
     "medical_record": {
+        "patient_id": "integer",
         "temperature": "float",
         "notes": "text",
         "medications": "text",
@@ -476,4 +477,17 @@ HTTP Status 404
     "success": false,
     "errors": [....] // list of errors
 }
+#+END_SRC
+
+** GET | Protected | '/api/patients/{patient_id}/medical_record/'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+    "success": "true",
+    "medical_records": [{"id": integer, "notes": text}...]
+}
+
 #+END_SRC
