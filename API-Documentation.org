@@ -479,7 +479,7 @@ HTTP Status 404
 }
 #+END_SRC
 
-** GET | Protected | '/api/patients/{patient_id}/medical_record/'
+** GET | Protected | '/api/patients/{patient_id}/medical_record'
 *** Request:
 Success:
 
