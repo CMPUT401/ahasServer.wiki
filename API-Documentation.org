@@ -342,3 +342,68 @@ HTTP Status 200
   "patients": [ { "first_name": "Justin", "last_name": "Barclay", "id": 1}...]
 }
 #+END_SRC
+
+** POST | Protected | '/api/medical_records'
+*** Request: 
+#+BEGIN_SRC javascript
+{
+    medical_record: {
+        temperature: float,
+        notes: text,
+        medications: text,
+        eyes: string,
+        oral: string,
+        ears: string,
+        glands: string,
+        skin: string,
+        abdomen: string,
+        urogential: string,
+        nervousSystem: string,
+        musculoskeletal: string,
+        cardiovascular: string,
+        heart_rate: integer,
+        respiratory: string,
+        respiratory_rate: integer,
+        attitudeBAR: Boolean,
+        attitudeQAR: Boolean,
+        attitudeDepressed: Boolean,
+        eyesN: Boolean,
+        eyesA: Boolean,
+        mmN: Boolean,
+        mmPale: Boolean,
+        mmJaundiced: Boolean,
+        mmTacky: Boolean,
+        earsN: Boolean,
+        earsA: Boolean,
+        earsEarMites: Boolean,
+        earsAU: Boolean,
+        earsAD: Boolean,
+        earsAS: Boolean,
+        glandsN: Boolean,
+        glandsA: Boolean,
+        skinN: Boolean,
+        skinA: Boolean,
+        abdomenN: Boolean,
+        abdomenA: Boolean,
+        urogentialN: Boolean,
+        urogentialA: Boolean,
+        nervousSystemN: Boolean,
+        nervousSystemA: Boolean,
+        musculoskeletalN: Boolean,
+        musculoskeletalA: Boolean,
+        cardiovascularN: Boolean,
+        cardiovascularA: Boolean,
+        respiratoryN: Boolean,
+        respiratoryA: Boolean
+    }
+}
+
+#+END_SRC
+Success:
+
+HTTP Status 201
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
