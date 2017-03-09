@@ -641,10 +641,9 @@ Success:
 HTTP Status 200
 #+BEGIN_SRC javascript
 {
-
+  "success": "boolean",
+  "schedule": 
 }
-
-
 #+END_SRC
 
 Failure:
