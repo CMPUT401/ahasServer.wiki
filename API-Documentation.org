@@ -598,5 +598,11 @@ HTTP Status 201
 }
 #+END_SRC
 
+Failure:
 
+#+BEGIN_SRC
+{
+  "success": "false",
+  "errors":["Reason can't be blank","Location can't be blank","Duration can't be blank", ... ect]}
+}
 
