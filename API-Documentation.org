@@ -407,6 +407,15 @@ HTTP Status 201
   "success": "true"
 }
 #+END_SRC
+Failure:
+
+HTTP Status 500
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
 
 ** GET | Protected | '/api/patients/{patient_id}/medical_records/{id}'
 *** Request:
@@ -491,3 +500,33 @@ HTTP Status 200
 }
 
 #+END_SRC
+
+
+
+** POST | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes'
+*** Request: 
+#+BEGIN_SRC javascript
+{
+   "notes": {
+      "medical_record_id": "integer",
+      "body": "text"
+      "initials": "string"
+}
+
+#+END_SRC
+Success:
+
+HTTP Status 201
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
+Failure:
+
+HTTP Status 500
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
