@@ -7,6 +7,8 @@
 - Kristy 
 - sprint2:  ID7.0.0 (login) , ID5.0.1 (view the contact information of AHAS staff)
 - sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.0 (search for AHAS staff contact info)
+-sprint4: ID8.0.0 (I want to be able to invite users to create an account), ID8.0.1: I want to be able to delete users, ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system. 
+
 
 
 - Marco
