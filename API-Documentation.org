@@ -348,6 +348,10 @@ HTTP Status 200
 #+BEGIN_SRC javascript
 {
    "medical_record": {
+        "patient_id": "integer",
+        "data": "datetime",
+        "summary": "string"
+        "signature": "text",
         "temperature": "float",
         "exam_notes": "text",
         "medications": "text",
@@ -427,6 +431,9 @@ HTTP Status 200
     "success": "true",
     "medical_record": {
         "patient_id": "integer",
+        "data": "datetime",
+        "summary": "string"
+        "signature": "text",
         "temperature": "float",
         "exam_notes": "text",
         "medications": "text",
