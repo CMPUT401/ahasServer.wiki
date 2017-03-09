@@ -516,7 +516,7 @@ HTTP Status 200
 {
    "note": {
       "medical_record_id": "integer",
-      "body": "text"
+      "body": "text",
       "initials": "string"
 }
 
