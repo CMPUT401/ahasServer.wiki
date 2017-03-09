@@ -537,6 +537,8 @@ HTTP Status 500
     "success": false,
     "errors": [....] // list of errors
 }
+#+END_SRC
+
 ** GET | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes/{note_id}'
 
 Success:
