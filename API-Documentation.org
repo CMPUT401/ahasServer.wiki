@@ -606,3 +606,53 @@ Failure: All codes besides 201 (5XX, or 200)
   "errors":["Reason can't be blank","Location can't be blank","Duration can't be blank", ... ect]}
 }
 
+
+** GET | Protected | '/api/schedules/{id}'
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+{
+    "schedule": { 
+         "appointmentStartDate": "1489077477",
+         "clientId": "1324",
+         "reason": "bitey dog",
+         "notes": ", 
+         "location": "1234 fake st",
+         "appointmentEndDate": "1489083859""
+          }
+}
+
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+
+** GET | Protected | '/api/schedules/'
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+{
+
+}
+
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+}
+#+END_SRC
