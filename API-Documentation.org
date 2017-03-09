@@ -620,7 +620,7 @@ HTTP Status 200
          "reason": "bitey dog",
          "notes": "", 
          "location": "1234 fake st",
-         "appointmentEndDate": "1489083859""
+         "appointmentEndDate": "1489083859"
           }
 }
 #+END_SRC
