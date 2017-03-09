@@ -605,7 +605,7 @@ Failure: All codes besides 201 (5XX, or 200)
   "success": "false",
   "errors":["Reason can't be blank","Location can't be blank","Duration can't be blank", ... ect]}
 }
-
+#+END_SRC
 
 ** GET | Protected | '/api/schedules/{id}'
 *** Request: 
@@ -623,8 +623,6 @@ HTTP Status 200
          "appointmentEndDate": "1489083859""
           }
 }
-
-
 #+END_SRC
 
 Failure:
@@ -636,7 +634,7 @@ HTTP Status 404
 }
 #+END_SRC
 
-** GET | Protected | '/api/schedules/'
+** GET | Protected | '/api/schedules'
 *** Request: 
 Success:
 
