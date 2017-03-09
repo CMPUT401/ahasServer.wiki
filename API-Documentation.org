@@ -408,7 +408,7 @@ HTTP Status 201
 }
 #+END_SRC
 
-** GET | Protected | '/api/patients/{patient_id}/medical_record/{id}'
+** GET | Protected | '/api/patients/{patient_id}/medical_records/{id}'
 *** Request:
 Success:
 
@@ -479,7 +479,7 @@ HTTP Status 404
 }
 #+END_SRC
 
-** GET | Protected | '/api/patients/{patient_id}/medical_record'
+** GET | Protected | '/api/patients/{patient_id}/medical_records'
 *** Request:
 Success:
 
