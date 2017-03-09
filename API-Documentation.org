@@ -349,7 +349,7 @@ HTTP Status 200
 {
    "medical_record": {
         "temperature": "float",
-        "notes": "text",
+        "exam_notes": "text",
         "medications": "text",
         "eyes": "string",
         "oral": "string",
@@ -428,7 +428,7 @@ HTTP Status 200
     "medical_record": {
         "patient_id": "integer",
         "temperature": "float",
-        "notes": "text",
+        "exam_notes": "text",
         "medications": "text",
         "eyes": "string",
         "oral": "string",
