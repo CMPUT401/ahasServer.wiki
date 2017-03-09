@@ -549,7 +549,7 @@ HTTP Status 200
   "success": "true"
   "note": {
       "medical_record_id": "integer",
-      "body": "text"
+      "body": "text",
       "initials": "string"
     }
 }
@@ -571,7 +571,7 @@ Success:
 HTTP Status 200
 #+BEGIN_SRC
 {
-  "success": "true"
+  "success": "true",
   "notes": [{"id": "integer", "date_created": "datetime"}...]
 }
 #+END_SRC
