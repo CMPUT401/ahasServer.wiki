@@ -582,12 +582,12 @@ ________
 NOTE: appointmentDate must be in unix epoch time. Duration is the length of the appointment in minutes
 
 #+BEGIN_SRC javascript
-{schedule: { appointmentDate: '1489077477',
+{schedule: { appointmentStartDate: '1489077477',
              clientId: @client.id,
              reason: 'bitey dog',
              notes: '', 
              location: '1234 fake st', 
-             duration: "20"}}
+             appointmentEndDate: '1489077477'}}
 
 #+END_SRC
 Success:
@@ -635,6 +635,7 @@ HTTP Status 404
 #+END_SRC
 
 ** GET | Protected | '/api/schedules'
+Note: Dates must be unix time
 *** Request: 
 Success:
 
@@ -642,7 +643,7 @@ HTTP Status 200
 #+BEGIN_SRC javascript
 {
   "success": "boolean",
-  "schedule": 
+  "schedule": [{"id": "integer", "appointmentStartDate": "datetime", "appointmentEndDate": "datetime"}...]
 }
 #+END_SRC
 
@@ -650,6 +651,6 @@ Failure:
 HTTP Status 404
 #+BEGIN_SRC
 { 
-    "success": false,
+    "success": false
 }
 #+END_SRC
