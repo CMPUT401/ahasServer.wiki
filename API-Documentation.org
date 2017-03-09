@@ -618,7 +618,7 @@ HTTP Status 200
          "appointmentStartDate": "1489077477",
          "clientId": "1324",
          "reason": "bitey dog",
-         "notes": ", 
+         "notes": "", 
          "location": "1234 fake st",
          "appointmentEndDate": "1489083859""
           }
