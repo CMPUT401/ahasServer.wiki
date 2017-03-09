@@ -579,7 +579,7 @@ HTTP Status 200
 ________
 
 ** POST | Protected | '/api/schedules'
-NOTE: appointmentDate must be in unix epoch time
+NOTE: appointmentDate must be in unix epoch time. Duration is the length of the appointment in minutes
 
 #+BEGIN_SRC javascript
 {schedule: { appointmentDate: '1489077477',
@@ -598,7 +598,7 @@ HTTP Status 201
 }
 #+END_SRC
 
-Failure:
+Failure: All codes besides 201 (5XX, or 200)
 
 #+BEGIN_SRC
 {
