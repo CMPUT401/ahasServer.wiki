@@ -569,6 +569,6 @@ HTTP Status 200
 #+BEGIN_SRC
 {
   "success": "true"
-  "notes": [{"id": "integer", "date_created": "datetime"
+  "notes": [{"id": "integer", "date_created": "datetime"}...]
 }
 #+END_SRC
