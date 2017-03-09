@@ -514,7 +514,7 @@ HTTP Status 200
 *** Request: 
 #+BEGIN_SRC javascript
 {
-   "notes": {
+   "note": {
       "medical_record_id": "integer",
       "body": "text"
       "initials": "string"
@@ -537,3 +537,38 @@ HTTP Status 500
     "success": false,
     "errors": [....] // list of errors
 }
+** GET | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes/{note_id}'
+
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "note": {
+      "medical_record_id": "integer",
+      "body": "text"
+      "initials": "string"
+    }
+}
+#+END_SRC
+Failure:
+
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": "Not found"
+}
+
+** GET | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes'
+
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "notes": [{"id": "integer", "date_created": "datetime"
+}
+#+END_SRC
