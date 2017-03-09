@@ -560,6 +560,7 @@ HTTP Status 404
     "success": false,
     "errors": "Not found"
 }
+#+END_SRC
 
 ** GET | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes'
 
