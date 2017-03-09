@@ -578,7 +578,7 @@ HTTP Status 200
 
 ________
 
-** POST | Protected | '/api/schedules
+** POST | Protected | '/api/schedules'
 NOTE: appointmentDate must be in unix epoch time
 
 #+BEGIN_SRC javascript
