@@ -194,6 +194,13 @@ ID3.0.5: I want to be able view new side notes after the medical history entry f
 Tests:
 	- Try viewing a side note
 
+ID3.0.6: I want to be able to see a list view of my side notes after the medical history entry finalized.
+   - Description/Details:
+     After the notes have been finalized, if I want to view the new notes in a list form.
+Tests:
+	- Try viewing a side note
+
+
 /Nice to Have:/
 
 ID3.1.0: I want to be able to interact with a anatomical diagram.
