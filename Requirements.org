@@ -187,6 +187,13 @@ Tests:
 ID3.0.4: I want to be able to record the follow up instructions given for a patient (CLAIMED)
     - Description/Details:
       As a vet, I want to be able to record any and all instructions given to the Client for follow up with their pet/patient.
+
+ID3.0.5: I want to be able view new side notes after the medical history entry finalized. (CLAIMED)
+   - Description/Details:
+     After the notes have been finalized, if I want to view the new notes.
+Tests:
+	- Try viewing a side note
+
 /Nice to Have:/
 
 ID3.1.0: I want to be able to interact with a anatomical diagram.
