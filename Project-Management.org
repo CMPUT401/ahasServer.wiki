@@ -6,7 +6,7 @@
 
 - Kristy 
 - sprint2:  ID7.0.0 (login) , ID5.0.1 (view the contact information of AHAS staff)
-- sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.0 (search for AHAS staff contact info)
+- sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.0 (search for AHAS staff contact info),ID 3.0.4(patient followup)
 - sprint4: ID8.0.0 (I want to be able to invite users to create an account), ID8.0.1: I want to be able to delete users, ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system. 
 
 
@@ -19,7 +19,7 @@
 
 - Eric
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view)
-- sprint3: 1.1.2 (patient only search), ID3.0.3, ID 3.0.4, ID 3.0.5(side notes), ID 4.0.1( add scheduler)
+- sprint3: 1.1.2 (patient only search), ID3.0.3,  ID 3.0.5, ID3.0.6(side notes), ID 4.0.1( add scheduler)
 - sprint4: 2.0.10, 2.0.11(adding and viewing alerts), 2.0.3(add patient picture), 2.0.1(preventative care items due), ID4.0.0(view scheduler)
 
 
