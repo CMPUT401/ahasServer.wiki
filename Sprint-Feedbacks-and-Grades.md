@@ -1,3 +1,6 @@
+### SPRINT 3 MEETING FEEDBACK
+- This bar shouldn't be visible 
+[Imgur](http://i.imgur.com/6mX8QSZ.png)
 ### Sprint 1 [95/100]
 
 The team has done a very nice job preparing a complete documentation for their requirements. User stories also include specification of test cases. 
