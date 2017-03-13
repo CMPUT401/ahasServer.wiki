@@ -1,5 +1,5 @@
 ### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
-- This bar shouldn't be visible (occasional bug) [Imgur](http://i.imgur.com/6mX8QSZ.png)
+- This bar shouldn't be visible (occasional bug) [Imgur](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe)
 - No feedback/confirmation when creating client
 - All patient functionality is missing (This should be done -Eric)
 - You can create duplicate clients
