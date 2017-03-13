@@ -10,8 +10,7 @@
 - Create button isn't disabled after first click for create client
 - Front end shouldn't be displaying NULLs
 - Auto generated documentation must be implemented (front and back end)
-- Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push -Eric)
-- 
+- Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push -Eric) 
 
 ### Sprint 1 [95/100]
 
