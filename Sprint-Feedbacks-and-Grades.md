@@ -1,7 +1,7 @@
 ### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
 - This bar shouldn't be visible (occasional bug) [Imgur](http://i.imgur.com/6mX8QSZ.png)
 - No feedback/confirmation when creating client
-- All patient functionality is missing
+- All patient functionality is missing (This should be done -Eric)
 - You can create duplicate clients
 - Data validations must be improved on all forms (stars added to mandatory fields)
 - URL names must be made consistent for front end
@@ -10,7 +10,7 @@
 - Create button isn't disabled after first click for create client
 - Front end shouldn't be displaying NULLs
 - Auto generated documentation must be implemented (front and back end)
-- Server is giving 500 Errors to create patient
+- Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push)
 - 
 
 ### Sprint 1 [95/100]
