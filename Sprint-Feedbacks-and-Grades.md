@@ -1,5 +1,5 @@
 ### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
-- This bar shouldn't be visible (occasional bug) [Imgur](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe)
+- This bar shouldn't be visible (occasional bug) [link](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe)
 - No feedback/confirmation when creating client
 - All patient functionality is missing (This should be done -Eric)
 - You can create duplicate clients
@@ -16,6 +16,24 @@
 
 -search bar standardization (buttons always beside bar), also move buttons to the right of bar 
 -date displayed on new medical record is too lengthy (includes info not needed)
+- Login button on main page should be aligned under text fields
+- Account creation page should redirect to login page after creation
+#### Patient
+- Patient search doesn't search on enter
+- Patient search button should be right of search bar
+- Patient search bar should be resettable via passing an empty input, and a clear button should be implemented
+- View patient page should show 0 or blank instead of null for all fields
+- View patient page: Edit info button doesn't work
+- Clicking the New Medical Record button opens a new medical record form at the bottom of the page
+- View patient page: View a medical record should provide ability to view multiple records
+- Create patient: gender should be a dropdown with (Male, Male Nutured, Female, Female Spayed, Unknown)
+- Repoductive status should be rolled into gender
+- checkid button doesn't do anything
+#### Client
+- Patient search doesn't search on enter
+- Patient search button should be right of search bar
+- Should show 0 or blank instead of null for all fields
+- 
 
 ### Sprint 1 [95/100]
 
