@@ -9,7 +9,7 @@ Example documentation: https://developer.github.com/v3/
 
 [[#schedules][Schedules]]
 
-[[[#contacts]Contacts]]
+[[[#contacts][Contacts]]
 
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
