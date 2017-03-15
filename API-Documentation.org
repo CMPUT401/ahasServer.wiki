@@ -1,12 +1,11 @@
 Example documentation: https://developer.github.com/v3/
-<<Routes>> Test
-
-<<User Authentication>>
-<<Clients>>
-<<Patients>>
-<<Schedules>>
-<<Contacts>>
-* [[Routes]]
+[[#4outes][Routes]]
+[[#user-Authentication][User Authentication]]
+[[#clients][Clients]]
+[[#patients][Patients]]
+[[#schedules][Schedules]]
+[[[#contacts]Contacts]]
+* Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
 *** Protected routes
 Any route that is protected, will need to include a JWT in the header
@@ -21,7 +20,7 @@ Example:
 "Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"
 #+END_SRC
 
-* [[User Authentication]]
+* User Authentication
 ** POST | Unprotected | '/api/signup'
 *** Request: 
 
@@ -80,7 +79,7 @@ HTTP Status: 201
 
 Failure:
 HTTP Status 404
-* [[Clients]]
+* Clients
 ** POST | Protected | '/api/client'
 *** Request: 
 Success:
@@ -177,7 +176,7 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
-* [[Patients]]
+* Patients
 ** POST | Protected | '/api/patients'
 *** Request: 
 
@@ -491,7 +490,7 @@ HTTP Status 200
 
 ________
 
-* [[Schedules]]
+* Schedules
 ** POST | Protected | '/api/schedules'
 NOTE: appointmentDate must be in unix epoch time. Duration is the length of the appointment in minutes
 
@@ -569,7 +568,7 @@ HTTP Status 404
 }
 #+END_SRC
 
-* [[Contacts]]
+* Contacts
 ** GET | Protected | '/api/contacts'
 *** Request:
 Success:
