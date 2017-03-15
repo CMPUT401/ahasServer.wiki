@@ -7,7 +7,7 @@
 - URL names must be made consistent for front end
 - Searching must be made case insensitve
 - Front end should be validating inputs better. On create client, fields shouldn't be red when they are empty
-- Create button isn't disabled after first click for create client
+- Create button isn't disabled after first click for create client (done -Marco)
 - Front end shouldn't be displaying NULLs
 - Auto generated documentation must be implemented (front and back end)
 - Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push -Eric) 
