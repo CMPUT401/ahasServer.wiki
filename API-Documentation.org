@@ -1,10 +1,16 @@
 Example documentation: https://developer.github.com/v3/
 [[#4outes][Routes]]
+
 [[#user-Authentication][User Authentication]]
+
 [[#clients][Clients]]
+
 [[#patients][Patients]]
+
 [[#schedules][Schedules]]
+
 [[[#contacts]Contacts]]
+
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
 *** Protected routes
