@@ -403,7 +403,8 @@ HTTP Status 200
         "cardiovascularA": "Boolean",
         "respiratoryN": "Boolean",
         "respiratoryA": "Boolean"
-    }
+    },
+    "medications": [{"type": "string", "name": "string", "reminder": "date"}....]"
 }
 
 #+END_SRC
@@ -428,6 +429,21 @@ HTTP Status 200
 }
 
 #+END_SRC
+
+** GET | Protected | '/api/patients/{patient_id}/medical_records/medication'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+    "success": "true",
+    "patient_id": integer,
+    "medications": [{"id": integer, "type": string, "name": string "reminder": date as integer}...]
+}
+
+#+END_SRC
+
 ** POST | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes'
 *** Request: 
 #+BEGIN_SRC javascript
