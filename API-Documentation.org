@@ -1,5 +1,11 @@
 Example documentation: https://developer.github.com/v3/
-* Routes
+<<Routes>>
+<<User Authentication>>
+<<Clients>>
+<<Patients>>
+<<Schedules>>
+<<Contacts>>
+* [[Routes]]
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
 *** Protected routes
 Any route that is protected, will need to include a JWT in the header
@@ -14,6 +20,7 @@ Example:
 "Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"
 #+END_SRC
 
+* [[User Authentication]]
 ** POST | Unprotected | '/api/signup'
 *** Request: 
 
@@ -72,142 +79,7 @@ HTTP Status: 201
 
 Failure:
 HTTP Status 404
-
-** POST | Protected | '/api/patients'
-*** Request: 
-
-#+BEGIN_SRC javascript
-
-{
-    "patient": 
-        { 
-            "client": "client id",
-            "species": "cat",
-            "name": "Chairman Meow",
-            "age": 17,
-            "gender": "Male",
-            "colour": "Red",
-            "tattoo": 197265,
-            "microchip": nil,
-            "reproductive_status": "Spade"
-        }
-}
-#+END_SRC
-
-*** Response:
-
-HTTP Status: 201
-
-Success: 
-#+BEGIN_SRC javascript
-{"success": "true"}
-#+END_SRC
-
-Failure:
-HTTP Status 5XX
-#+BEGIN_SRC javascript
-{
-    "success": "false"
-    "errors": [....] // a list of errors with the request
-}
-#+END_SRC
-
-** GET | Protected | '/api/patients/{id}'
-*** Request: 
-Success:
-
-HTTP Status 200
-#+BEGIN_SRC javascript
-
-{
-    "success": true,
-    "patient": 
-        { 
-            "client": "client id",
-            "species": "cat",
-            "name": "Chairman Meow",
-            "age": 17,
-            "gender": "Male",
-            "colour": "Red",
-            "tattoo": 197265,
-            "microchip": nil,
-            "reproductive_status": "Spade"
-        }
-}
-
-#+END_SRC
-
-Failure:
-HTTP Status 404
-
-#+BEGIN_SRC
-{ 
-    "success": false,
-    "errors": [....] // list of errors
-}
-#+END_SRC
-
-
-** GET | Protected | '/api/client/{id}'
-*** Request: 
-Success:
-
-HTTP Status 200
-#+BEGIN_SRC javascript
-
-{
-    "success": true,
-    "client": 
-        {
-        "firstName": "Justin"
-        "lastName": "Barclay"
-        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
-        "phoneNumber": "7805555555"
-        "email": "fakejustin@ualberta.ca"
-        "licos": "123456"
-        "socialAssistance": "76543"
-        "pets": "12404"
-        }
-}
-
-#+END_SRC
-
-Failure:
-HTTP Status 404
-
-** GET | Protected | '/api/client/{id}'
-*** Request: 
-Success:
-
-HTTP Status 200
-#+BEGIN_SRC javascript
-
-{
-    "success": true,
-    "client": 
-        {
-        "firstName": "Justin"
-        "lastName": "Barclay"
-        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
-        "phoneNumber": "7805555555"
-        "email": "fakejustin@ualberta.ca"
-        "licos": "123456"
-        "socialAssistance": "76543"
-        "pets": "12404"
-        }
-}
-
-#+END_SRC
-
-Failure:
-HTTP Status 404
-#+BEGIN_SRC
-{ 
-    "success": false,
-    "errors": [....] // list of errors
-}
-#+END_SRC
-
+* [[Clients]]
 ** POST | Protected | '/api/client'
 *** Request: 
 Success:
@@ -246,79 +118,103 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
-
-
-
-
-** POST | Protected | '/api/contacts'
+** GET | Protected | '/api/client/{id}'
 *** Request: 
-Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
-#+BEGIN_SRC javascript
-{
-  "contact": 
-   {
-     "first_name": "Justin" 
-     "last_name": "Barclay",
-     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-     "email": "fakejustin@ualberta.ca",
-     "phone_number": "555-555-5555",
-     "fax_number": "555-555-5556",
-     "contact_type": "Veterinarian"
-   }
-}
-
-#+END_SRC
-Success:
-
-HTTP Status 201
-#+BEGIN_SRC
-{
-  "success": "true"
-}
-#+END_SRC
-Failure:
-HTTP Status 500
-
-#+BEGIN_SRC
-{ 
-    "success": false,
-    "errors": [....] // list of errors
-}
-#+END_SRC
-
-
-
-** GET | Protected | '/api/contacts/{id}'
-*** Request:
 Success:
 
 HTTP Status 200
-#+BEGIN_SRC
+#+BEGIN_SRC javascript
+
 {
-  "success": "true"
-  "contact": 
-   {
-     "first_name": "Justin",
-     "last_name": "Barclay"
-     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-     "email": "fakejustin@ualberta.ca",
-     "phone_number": "555-555-5555",
-     "fax_number": "555-555-5556",
-     "contact_type": "Veterinarian"
-   }
+    "success": true,
+    "client": 
+        {
+        "firstName": "Justin"
+        "lastName": "Barclay"
+        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
+        "phoneNumber": "7805555555"
+        "email": "fakejustin@ualberta.ca"
+        "licos": "123456"
+        "socialAssistance": "76543"
+        "pets": "12404"
+        }
 }
+
 #+END_SRC
+
 Failure:
 HTTP Status 404
+** GET | Protected | '/api/client/{id}'
+*** Request: 
+Success:
 
+HTTP Status 200
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+    "client": 
+        {
+        "firstName": "Justin"
+        "lastName": "Barclay"
+        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
+        "phoneNumber": "7805555555"
+        "email": "fakejustin@ualberta.ca"
+        "licos": "123456"
+        "socialAssistance": "76543"
+        "pets": "12404"
+        }
+}
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
 #+BEGIN_SRC
 { 
     "success": false,
     "errors": [....] // list of errors
 }
 #+END_SRC
+* [[Patients]]
+** POST | Protected | '/api/patients'
+*** Request: 
 
+#+BEGIN_SRC javascript
 
+{
+    "patient": 
+        { 
+            "client": "client id",
+            "species": "cat",
+            "name": "Chairman Meow",
+            "age": 17,
+            "gender": "Male",
+            "colour": "Red",
+            "tattoo": 197265,
+            "microchip": nil,
+            "reproductive_status": "Spade"
+        }
+}
+#+END_SRC
+
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{"success": "true"}
+#+END_SRC
+
+Failure:
+HTTP Status 5XX
+#+BEGIN_SRC javascript
+{
+    "success": "false"
+    "errors": [....] // a list of errors with the request
+}
+#+END_SRC
 ** GET | Protected | '/api/patients'
 *** Request:
 Success:
@@ -330,19 +226,40 @@ HTTP Status 200
   "patients": [ { "name": "Chairman Meow, "id": 1}...]
 }
 #+END_SRC
-
-** GET | Protected | '/api/contacts'
-*** Request:
+** GET | Protected | '/api/patients/{id}'
+*** Request: 
 Success:
 
 HTTP Status 200
-#+BEGIN_SRC
+#+BEGIN_SRC javascript
+
 {
-  "success": "true"
-  "patients": [ { "first_name": "Justin", "last_name": "Barclay", "id": 1}...]
+    "success": true,
+    "patient": 
+        { 
+            "client": "client id",
+            "species": "cat",
+            "name": "Chairman Meow",
+            "age": 17,
+            "gender": "Male",
+            "colour": "Red",
+            "tattoo": 197265,
+            "microchip": nil,
+            "reproductive_status": "Spade"
+        }
 }
+
 #+END_SRC
 
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
 ** POST | Protected | '/api/patients/{patient_id}/medical_records'
 *** Request: 
 #+BEGIN_SRC javascript
@@ -420,7 +337,6 @@ HTTP Status 500
     "errors": [....] // list of errors
 }
 #+END_SRC
-
 ** GET | Protected | '/api/patients/{patient_id}/medical_records/{id}'
 *** Request:
 Success:
@@ -494,7 +410,6 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
-
 ** GET | Protected | '/api/patients/{patient_id}/medical_records'
 *** Request:
 Success:
@@ -507,9 +422,6 @@ HTTP Status 200
 }
 
 #+END_SRC
-
-
-
 ** POST | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}/notes'
 *** Request: 
 #+BEGIN_SRC javascript
@@ -578,6 +490,7 @@ HTTP Status 200
 
 ________
 
+* [[Schedules]]
 ** POST | Protected | '/api/schedules'
 NOTE: appointmentDate must be in unix epoch time. Duration is the length of the appointment in minutes
 
@@ -604,6 +517,27 @@ Failure: All codes besides 201 (5XX, or 200)
 {
   "success": "false",
   "errors":["Reason can't be blank","Location can't be blank","Duration can't be blank", ... ect]}
+}
+#+END_SRC
+
+** GET | Protected | '/api/schedules'
+Note: Dates must be unix time
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+{
+  "success": "boolean",
+  "schedule": [{"id": "integer", "appointmentStartDate": "datetime", "appointmentEndDate": "datetime"}...]
+}
+#+END_SRC
+
+Failure:
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false
 }
 #+END_SRC
 
@@ -634,23 +568,79 @@ HTTP Status 404
 }
 #+END_SRC
 
-** GET | Protected | '/api/schedules'
-Note: Dates must be unix time
-*** Request: 
+* [[Contacts]]
+** GET | Protected | '/api/contacts'
+*** Request:
 Success:
 
 HTTP Status 200
-#+BEGIN_SRC javascript
+#+BEGIN_SRC
 {
-  "success": "boolean",
-  "schedule": [{"id": "integer", "appointmentStartDate": "datetime", "appointmentEndDate": "datetime"}...]
+  "success": "true"
+  "patients": [ { "first_name": "Justin", "last_name": "Barclay", "id": 1}...]
 }
 #+END_SRC
+** POST | Protected | '/api/contacts'
+*** Request: 
+Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
+#+BEGIN_SRC javascript
+{
+  "contact": 
+   {
+     "first_name": "Justin" 
+     "last_name": "Barclay",
+     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
+     "email": "fakejustin@ualberta.ca",
+     "phone_number": "555-555-5555",
+     "fax_number": "555-555-5556",
+     "contact_type": "Veterinarian"
+   }
+}
 
+#+END_SRC
+Success:
+
+HTTP Status 201
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
 Failure:
-HTTP Status 404
+HTTP Status 500
+
 #+BEGIN_SRC
 { 
-    "success": false
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+** GET | Protected | '/api/contacts/{id}'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "contact": 
+   {
+     "first_name": "Justin",
+     "last_name": "Barclay"
+     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
+     "email": "fakejustin@ualberta.ca",
+     "phone_number": "555-555-5555",
+     "fax_number": "555-555-5556",
+     "contact_type": "Veterinarian"
+   }
+}
+#+END_SRC
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
 }
 #+END_SRC
