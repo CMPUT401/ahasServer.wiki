@@ -29,11 +29,17 @@
 - Create patient: gender should be a dropdown with (Male, Male Nutured, Female, Female Spayed, Unknown)
 - Repoductive status should be rolled into gender
 - checkid button doesn't do anything
+- Create patient button provides no indication of what happend when it clicked 
 #### Client
 - Patient search doesn't search on enter
 - Patient search button should be right of search bar
 - Should show 0 or blank instead of null for all fields
-- 
+#### Contacts
+- Enter while in search bar doesn't work
+- Search button should be to the right of search bar
+- Clicking on a contact while search is active doesn't work
+- I can create duplicate contacts
+- Create contact isn't cleared out 
 
 ### Sprint 1 [95/100]
 
