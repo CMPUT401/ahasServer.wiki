@@ -12,6 +12,10 @@
 - Auto generated documentation must be implemented (front and back end)
 - Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push -Eric) 
 
+### Some more points to fix
+
+-search bar standardization (buttons always beside bar), also move buttons to the right of bar 
+
 ### Sprint 1 [95/100]
 
 The team has done a very nice job preparing a complete documentation for their requirements. User stories also include specification of test cases. 
