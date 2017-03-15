@@ -2,7 +2,7 @@
 - This bar shouldn't be visible (occasional bug) [link](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe)
 - No feedback/confirmation when creating client
 - All patient functionality is missing (This should be done -Eric)
-- You can create duplicate clients
+- You can create duplicate clients (create button is disabled after button click. re-enabled if there's a bad request -Marco)
 - Data validations must be improved on all forms (stars added to mandatory fields)
 - URL names must be made consistent for front end
 - Searching must be made case insensitve
