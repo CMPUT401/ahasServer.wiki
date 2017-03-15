@@ -15,6 +15,7 @@
 ### Some more points to fix
 
 -search bar standardization (buttons always beside bar), also move buttons to the right of bar 
+-date displayed on new medical record is too lengthy (includes info not needed)
 
 ### Sprint 1 [95/100]
 
