@@ -74,3 +74,23 @@ Please keep in mind that What we expect for project management is a clean and ac
 - Project Management [20/20]
 
   - The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
+
+### Sprint3 [75/100]
+
+Code [50/65]
+- The team had promised 15 stories. 10 stories are complete. 5 stories are done but they did not make it to merge them and get them working.
+
+Completed Stories: 
+Login works, Sign up works, Create Contact, View contact, Search contact, Create client, Search client, View client, View list, View patient
+
+Broken/Not complete Stories:
+Create Patient, Create Medical records, View medical records, List medical record, Add signature to medical records
+
+Test [15/15]
+- The team has implemented API tests with 175 assertions as well as front-end tests with 160 assertions.
+
+Doc[0/10]
+- Documentation is not there
+
+Project Management [10/10]
+- The team has managed to follow their plan for this sprint and has delivered an enough detailed plan for their next sprint.
