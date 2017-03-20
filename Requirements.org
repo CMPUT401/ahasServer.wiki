@@ -119,7 +119,7 @@ Tests:
 	- Try viewing the radiography list of a patient without an extensive radiography history
 	- Try adding a radiography
 
-ID2.0.8:I want to be able to view patient vaccination history and add if necessary 
+ID2.0.8:I want to be able to view patient vaccination history and add if necessary (CLAIMED -Kristy)
    - Description/Details:
      As a vet I want to be able to view a patient's vaccination history through a scrollable list. The list contains things such as vaccine history- where in body, by who as well as date, time, as well as enter what type of antiparasitic is prescribed, as well as readministration date and reason for treatment.
 Tests:
