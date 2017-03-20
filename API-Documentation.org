@@ -586,7 +586,7 @@ HTTP Status 500:  Will be returned if medical record is 1+ day old, in addition 
     "errors": [....] // list of errors
 }
 #+END_SRC
-** PATCH | Protected | '/api/patients/{patient_id}/medical_records'
+** PATCH | Protected | '/api/patients/{patient_id}/medical_records/{medical_record_id}'
 Note: Request body can be some subset of medical record fields.
 *** Request: 
 #+BEGIN_SRC javascript
