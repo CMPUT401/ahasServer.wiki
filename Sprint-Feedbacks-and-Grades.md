@@ -14,8 +14,9 @@
 
 ### Some more points to fix
 
--search bar standardization (buttons always beside bar), also move buttons to the right of bar 
--date displayed on new medical record is too lengthy (includes info not needed)
+-search bar standardization (buttons always beside bar), also move buttons to the right of bar
+ 
+-date displayed on new medical record is too lengthy (includes info not needed) (done, tho yet to receive feedback on current format implemented (mar 21/17) -kristy)
 - Login button on main page should be aligned under text fields
 - Account creation page should redirect to login page after creation
 #### Patient
