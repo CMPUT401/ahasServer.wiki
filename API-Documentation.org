@@ -865,3 +865,38 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
+----
+** PUT | Protected | '/api/contacts/{id}'
+*** Request:
+#+BEGIN_SRC
+{
+  "success": "true"
+  "contact": 
+   {
+     "first_name": "Justin",
+     "last_name": "Barclay"
+     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
+     "email": "fakejustin@ualberta.ca",
+     "phone_number": "555-555-5555",
+     "fax_number": "555-555-5556",
+     "contact_type": "Veterinarian"
+   }
+}
+#+END_SRC
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
