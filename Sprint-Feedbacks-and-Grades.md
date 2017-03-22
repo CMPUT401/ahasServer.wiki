@@ -34,7 +34,7 @@
 #### Client
 - Patient search doesn't search on enter
 - Patient search button should be right of search bar
-- Should show 0 or blank instead of null for all fields
+- Should show 0 or blank instead of null for all fields (done -Marco)
 #### Contacts (all should be done - Kristy)
 - Enter while in search bar doesn't work
 - Search button should be to the right of search bar
