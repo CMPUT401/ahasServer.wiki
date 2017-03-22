@@ -275,7 +275,7 @@ HTTP Status 200
               }},
         "generalAlerts":  
         [  
-        {  
+        [{  
             "id":298486374,
             "body":"You are not supposed to understand this",
             "initials":"GG",
@@ -283,7 +283,7 @@ HTTP Status 200
             "created_at":"2017-03-22T07:31:04.979Z",
             "updated_at":"2017-03-22T07:31:04.979Z",
             "is_alert":true
-        }]
+        }], []]
 
 "medicationAlerts":[  
     {  
