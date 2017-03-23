@@ -954,12 +954,12 @@ HTTP Status 200
 #+END_SRC
 
 
-** GET | Protected | '/api/patients/{patient_id}/images/{id}'
+** Post | Protected | '/api/patients/{patient_id}/images'
 *** Request:
 #+BEGIN_SRC
 {
   "success": "true"
-  "images": 
+  "image": 
    {
     "name": "string",
     "data": "string",
