@@ -18,11 +18,12 @@
 - sprint5: make front-end form validation for new-client. make success pop-up message for new-client, edit-client, lab-result-upload, and radiography-upload. 
 - sprint5: make front-end form validation for new-client. make success pop-up message for new-client, edit-client, lab-result-upload, and radiography-upload. Make error messages for unsuccessful uploads. 
 
+
 - Eric
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view)
 - sprint3: 1.1.2 (patient only search), ID3.0.3,  ID 3.0.5, ID3.0.6(side notes), ID 4.0.1( add scheduler)
 - sprint4: 2.0.10, 2.0.11(adding and viewing alerts), 2.0.3(add patient picture), 2.0.1(preventative care items due), ID4.0.0(view scheduler)
--sprint5: editing and deleting appointments, editable patient, error messages
+- sprint5: editing and deleting appointments, editable patient, error messages
 
 
 - Justin
