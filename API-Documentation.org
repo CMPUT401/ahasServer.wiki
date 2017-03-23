@@ -611,7 +611,16 @@ HTTP Status 200
         "cardiovascularN": "Boolean",
         "cardiovascularA": "Boolean",
         "respiratoryN": "Boolean",
-        "respiratoryA": "Boolean"
+        "respiratoryA": "Boolean",      
+        "oralA": "Boolean",
+        "oralN": "Boolean",
+        "mcsMod": "Boolean",
+        "mcsN: "Boolean",
+        "mcsMild": "Boolean",
+        "mcsSevere": "Boolean",
+        "weight": "integer",
+        "weightUnit": "string",
+        "bcsVal": "integer"
     }
 }
 
@@ -689,7 +698,16 @@ Note: Request body can be some subset of medical record fields.
         "cardiovascularN": "Boolean",
         "cardiovascularA": "Boolean",
         "respiratoryN": "Boolean",
-        "respiratoryA": "Boolean"
+        "respiratoryA": "Boolean",
+        "oralA": "Boolean",
+        "oralN": "Boolean",
+        "mcsMod": "Boolean",
+        "mcsN: "Boolean",
+        "mcsMild": "Boolean",
+        "mcsSevere": "Boolean",
+        "weight": "integer",
+        "weightUnit": "string",
+        "bcsVal": "integer"
     }
 }
 
