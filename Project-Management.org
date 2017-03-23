@@ -15,6 +15,7 @@
 - sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
 - sprint3: ID1.1.0 (preview client info), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history)
 - sprint4: 2.0.6a (add lab result) 2.0.6b (view lab result) 2.0.7a (add radiography result) 2.0.7b (view radiography result) 1.1.0a (edit client information)
+- sprint5: make front-end form validation for new-client. make success pop-up message for new-client, edit-client, lab-result-upload, and radiography-upload. 
 
 
 - Eric
