@@ -477,7 +477,7 @@ HTTP Status 200
 
 #+END_SRC
 
-** GET | Protected | '/api/patients/{patient_id}/medical_records/medication'
+** GET | Protected | '/api/patients/{patient_id}/medication'
 *** Request:
 Success:
 
