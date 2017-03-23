@@ -885,6 +885,8 @@ HTTP Status 404
    }
 }
 #+END_SRC
+
+*** Response:
 Success:
 
 HTTP Status 200
@@ -906,7 +908,7 @@ HTTP Status 404
 * Images
 
 ** GET | Protected | '/api/patients/{patient_id}/images/{id}'
-*** Request:
+*** Response:
 Success:
 
 HTTP Status 201
@@ -924,7 +926,6 @@ HTTP Status 201
 }
 #+END_SRC
 
-#+END_SRC
 Failure:
 HTTP Status 5XX
 
@@ -935,7 +936,7 @@ HTTP Status 5XX
 }
 #+END_SRC
 ** GET | Protected | '/api/patients/{patient_id}/images'
-*** Request:
+*** Response:
 Success:
 
 HTTP Status 200
