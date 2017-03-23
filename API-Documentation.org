@@ -911,7 +911,7 @@ HTTP Status 404
 *** Response:
 Success:
 
-HTTP Status 201
+HTTP Status 200
 #+BEGIN_SRC
 {
   "success": "true"
@@ -927,7 +927,7 @@ HTTP Status 201
 #+END_SRC
 
 Failure:
-HTTP Status 5XX
+HTTP Status 404
 
 #+BEGIN_SRC
 { 
@@ -981,7 +981,7 @@ HTTP Status 200
 #+END_SRC
 
 Failure:
-HTTP Status 404
+HTTP Status 5XX
 
 #+BEGIN_SRC
 { 
@@ -989,3 +989,22 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
+
+** GET | Protected | '/api/patients/{patient_id}/images/filter/{filter}'
+*** Response:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "images": 
+   [{
+    "name": "string",
+    "id": "integer",
+    "picture_type": {filter}
+    "date": "unix time",
+   }...]
+}
+#+END_SRC
+
