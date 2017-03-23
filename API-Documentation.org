@@ -1,5 +1,5 @@
 Example documentation: https://developer.github.com/v3/
-[[#4outes][Routes]]
+[[#routes][Routes]]
 
 [[#user-Authentication][User Authentication]]
 
@@ -10,6 +10,8 @@ Example documentation: https://developer.github.com/v3/
 [[#schedules][Schedules]]
 
 [[#contacts][Contacts]]
+
+[[#images][Images]]
 
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
@@ -891,6 +893,92 @@ HTTP Status 200
   "success": "true"
 }
 #+END_SRC
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+
+* Images
+
+** GET | Protected | '/api/patients/{patient_id}/images/{id}'
+*** Request:
+Success:
+
+HTTP Status 201
+#+BEGIN_SRC
+{
+  "success": "true"
+  "images": 
+   {
+    "name": "string",
+    "data": "string",
+    "picture_type": {"lab_result", "radiograph", "portrait"},
+    "patient_id": "integer",
+    "date": "unix time",
+   }
+}
+#+END_SRC
+
+#+END_SRC
+Failure:
+HTTP Status 5XX
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+** GET | Protected | '/api/patients/{patient_id}/images'
+*** Request:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+  "images": 
+   [{
+    "name": "string",
+    "id": "integer",
+    "picture_type": {"lab_result", "radiograph", "portrait"},
+    "date": "unix time",
+   }...]
+}
+#+END_SRC
+
+
+** GET | Protected | '/api/patients/{patient_id}/images/{id}'
+*** Request:
+#+BEGIN_SRC
+{
+  "success": "true"
+  "images": 
+   {
+    "name": "string",
+    "data": "string",
+    "id": "integer",
+    "picture_type": {"lab_result", "radiograph", "portrait"},
+    "patient_id": "integer",
+    "date": "unix time",
+   }
+}
+#+END_SRC
+
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{ 
+    "success": true
+}
+#+END_SRC
+
 Failure:
 HTTP Status 404
 
