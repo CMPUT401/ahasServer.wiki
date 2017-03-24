@@ -45,3 +45,8 @@ This app is designed to serve as an EMR for the Nonprofit organization AHAS. The
 `git clone git@github.com:CMPUT401/vettr_server.git`
 
 `git clone git@github.com:CMPUT401/vettr_web.git`
+
+Sprint 4.
+
+Traceability and Test Matrices
+1. https://docs.google.com/a/ualberta.ca/spreadsheets/d/1VnieQUYxHzeNSljPiU1oB6H53clNeCmBTL_zc4f4XmE/edit?usp=sharing
