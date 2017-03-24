@@ -29,10 +29,12 @@
 - sprint2: ID2.0.0, ID2.0.2 (patient creation/patient view),ID7.0.0 (login)
 - sprint3: ID1.1.2 (patient only search), ID2.0.4 (view patient history), ID2.0.5 (medication history), ID2.0.6 (lab result history), ID2.0.7(radio history), ID3.0.0 (add new medical history entry), ID4.0.0  (med history), ID5.0.1 (view the contact information of AHAS staff)
 - sprint 4:  ID8.0.0 (I want to be able to invite users to create an account), ID8.0.1: I want to be able to delete users, sprint4: 2.0.6a (add lab result) 2.0.6b (view lab result), 2.0.10, 2.0.11(adding and viewing alerts)
+- sprint5: implement 8.0.0 series of admin functions, enahnce tests, bugfixes as needed
 
 
 - Mackenzie 
 - sprint2: ID1.1.1 (search client) ID1.0.1 (new client)
 - sprint3: ID1.1.0 (preview client info), ID2.0.8 (view patient vaccination history), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized), ID3.0.3, ID 3.0.4(side notes), ID 4.0.1
--sprint4: ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system, 2.0.7a (add radiography result) 2.0.7b (view radiography result) 1.1.0a (edit client information), 2.0.1(preventative care items due)
+- sprint4: ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system, 2.0.7a (add radiography result) 2.0.7b (view radiography result) 1.1.0a (edit client information), 2.0.1(preventative care items due)
+- sprint5: make things editable, enahnce tests, bugfixes as needed
 
