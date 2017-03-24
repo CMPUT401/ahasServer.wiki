@@ -6,8 +6,8 @@
 
 - Kristy 
 - sprint2:  ID7.0.0 (login) , ID5.0.1 (view the contact information of AHAS staff)
-- sprint3: ID2.0.8 (view patient vaccination history), ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry), ID3.0.2(medical history entry auto finalized),ID5.0.0 (search for AHAS staff contact info),ID 3.0.4(patient followup)
-- sprint4: ID8.0.0 (I want to be able to invite users to create an account), ID8.0.1: I want to be able to delete users, ID8.1.0: I want to be able to add volunteers to the system, ID8.1.1: I want to be able to delete volunteers from our system. 
+- sprint3: ID3.0.0 (add new medical history entry), ID3.0.1 (add a signature to end of medical entry),,ID5.0.0 (search for AHAS staff contact info),ID 3.0.4(patient followup)
+- sprint4: edit contact,  ID3.0.2(medical history entry auto finalized),  ID2.0.8 (view patient vaccination history),updates to med rec as per client meeting, finalized edit medical record, and view non editable. 
 - sprint 5- add technicians to contact types and rearrange ui to accomodate, split up scss style file for readability, cleanup any dead code within my previously claimed tasks, integrate null fixes that justin built us, make url names consistent, make summary required on medical record so that patient history component never contains only a date, make it so that login page is not accessible when logged in  . 
 
 
