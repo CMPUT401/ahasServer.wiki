@@ -368,7 +368,8 @@ HTTP Status 404
         "cardiovascularA": "Boolean",
         "respiratoryN": "Boolean",
         "respiratoryA": "Boolean"
-    }
+    },
+    "medications": [{"type": "string", "name": "string", "reminder": "date", "patient_id": "integer"}....]"
 }
 
 #+END_SRC
@@ -449,7 +450,7 @@ HTTP Status 200
         "respiratoryN": "Boolean",
         "respiratoryA": "Boolean"
     },
-    "medications": [{"type": "string", "name": "string", "reminder": "date"}....]"
+    "medications": [{"type": "string", "name": "string", "reminder": "date", "patient_id": "integer"}....]"
 }
 
 #+END_SRC
@@ -612,13 +613,15 @@ HTTP Status 200
         "oralA": "Boolean",
         "oralN": "Boolean",
         "mcsMod": "Boolean",
-        "mcsN: "Boolean",
+        "mcsN": "Boolean",
         "mcsMild": "Boolean",
         "mcsSevere": "Boolean",
         "weight": "integer",
         "weightUnit": "string",
         "bcsVal": "integer"
-    }
+    }, 
+
+    "medications": [{"type": "string", "name": "string", "reminder": "date", "patient_id": "integer"}....]"
 }
 
 #+END_SRC
