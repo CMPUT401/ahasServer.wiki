@@ -933,6 +933,7 @@ HTTP Status 200
    {
     "name": "string",
     "data": "string",
+    "data_type": "string",
     "picture_type": {"lab_result", "radiograph", "portrait"},
     "patient_id": "integer",
     "date": "unix time",
@@ -977,6 +978,7 @@ HTTP Status 200
    {
     "name": "string",
     "data": "string",
+    "data_type": "string",
     "id": "integer",
     "picture_type": {"lab_result", "radiograph", "portrait"},
     "patient_id": "integer",
