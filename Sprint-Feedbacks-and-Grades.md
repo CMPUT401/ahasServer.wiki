@@ -18,6 +18,7 @@
 - remove pleases from prompt headings
 - rearrange side notes ui for spacing consistency
 - patient page image server request is still using some incorrect values and resulting in error
+- side note creation page does not clear the inputs after creating a side note, when you navigate back to the create the inputs still contain the last entered info
 
 ### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
 - This bar shouldn't be visible (occasional bug) [link](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe) - done . want feedback on the current behaviour though. made it so that upon any transition to login page, if user is logged in, we auto logout. -Kristy
