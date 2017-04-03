@@ -1,3 +1,47 @@
+-### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
+-- This bar shouldn't be visible (occasional bug) [link](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe) - done . want feedback on the current behaviour though. made it so that upon any transition to login page, if user is logged in, we auto logout. -Kristy
+-- No feedback/confirmation when creating client
+-- All patient functionality is missing (This should be done -Eric)
+-- You can create duplicate clients (create button is disabled after button click. re-enabled if there's a bad request -Marco)
+-- Data validations must be improved on all forms (stars added to mandatory fields)
+-- URL names must be made consistent for front end
+-- Searching must be made case insensitve (done in search-contacts -Kristy)
+-- Front end should be validating inputs better. On create client, fields shouldn't be red when they are empty
+-- Create button isn't disabled after first click for create client (done -Marco)
+-- Front end shouldn't be displaying NULLs (done for client info -Marco)
+-- Auto generated documentation must be implemented (front and back end)
+-- Server is giving 500 Errors to create patient (This is fixed on my branch, will fix push -Eric) 
+-
+-### Some more points to fix
+-
+--search bar standardization (buttons always beside bar), also move buttons to the right of bar
+- 
+--date displayed on new medical record is too lengthy (includes info not needed) (done, tho yet to receive feedback on current format implemented (mar 21/17) -kristy)
+-- Login button on main page should be aligned under text fields
+-- Account creation page should redirect to login page after creation
+-#### Patient
+-- Patient search doesn't search on enter
+-- Patient search button should be right of search bar
+-- Patient search bar should be resettable via passing an empty input, and a clear button should be implemented
+-- View patient page should show 0 or blank instead of null for all fields
+-- View patient page: Edit info button doesn't work
+-- Clicking the New Medical Record button opens a new medical record form at the bottom of the page
+-- View patient page: View a medical record should provide ability to view multiple records
+-- Create patient: gender should be a dropdown with (Male, Male Nutured, Female, Female Spayed, Unknown)
+-- Repoductive status should be rolled into gender
+-- checkid button doesn't do anything
+-- Create patient button provides no indication of what happend when it clicked 
+-#### Client
+-- Patient search doesn't search on enter
+-- Patient search button should be right of search bar
+-- Should show 0 or blank instead of null for all fields (done -Marco)
+-#### Contacts (all should be done - Kristy)
+-- Enter while in search bar doesn't work
+-- Search button should be to the right of search bar
+-- Clicking on a contact while search is active doesn't work
+-- I can create duplicate contacts (create button disabled now)
+-- Create contact isn't cleared out 
+
 ### Sprint 1 [95/100]
 
 The team has done a very nice job preparing a complete documentation for their requirements. User stories also include specification of test cases. 
