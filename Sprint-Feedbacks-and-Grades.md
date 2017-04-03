@@ -1,4 +1,4 @@
--### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
+### SPRINT 3 MEETING FEEDBACK: Mark off your name once you have addressed it
 -- This bar shouldn't be visible (occasional bug) [link](http://i.imgur.com/6mX8QSZ.png) (This bar is only visible when you're still "signed in" but JWOT expired)(i believe) - done . want feedback on the current behaviour though. made it so that upon any transition to login page, if user is logged in, we auto logout. -Kristy
 -- No feedback/confirmation when creating client
 -- All patient functionality is missing (This should be done -Eric)
