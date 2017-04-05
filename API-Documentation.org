@@ -740,7 +740,7 @@ NOTE: appointmentDate must be in unix epoch time. Duration is the length of the 
              reason: 'bitey dog',
              notes: '', 
              location: '1234 fake st', 
-             appointmentEndDate: '1489077477'}}
+             duration: '1489077477'}}
 
 #+END_SRC
 Success:
@@ -769,7 +769,7 @@ HTTP Status 200
 #+BEGIN_SRC javascript
 {
   "success": "boolean",
-  "schedule": [{"id": "integer", "appointmentStartDate": "datetime", "appointmentEndDate": "datetime"}...]
+  "schedule": [{"id": "integer", "appointmentStartDate": "integer", "duration": "integer", patientFirstName: "string",              patientLastName: "String"}...]
 }
 #+END_SRC
 
@@ -794,13 +794,47 @@ HTTP Status 200
          "reason": "bitey dog",
          "notes": "", 
          "location": "1234 fake st",
-         "appointmentEndDate": "1489083859"
+         "duration": "1489083859"
           }
 }
 #+END_SRC
 
 Failure:
 HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+** PUT | Protected | '/api/schedules/{id}'
+*** Request:
+#+BEGIN_SRC
+{
+  "success": "true",
+    "schedule": { 
+         "appointmentStartDate": "1489077477",
+         "clientId": "1324",
+         "reason": "bitey dog",
+         "notes": "", 
+         "location": "1234 fake st",
+         "duration": "1489083859"
+          }
+
+}
+#+END_SRC
+
+*** Response:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
+Failure:
+HTTP Status 404
+
 #+BEGIN_SRC
 { 
     "success": false,
@@ -1026,4 +1060,3 @@ HTTP Status 200
    }...]
 }
 #+END_SRC
-
