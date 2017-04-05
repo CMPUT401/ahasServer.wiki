@@ -1,17 +1,17 @@
 ### Latest revision suggestions from meeting (April 3 11am meeting)
 
 - patients page has a heading , client page does not , does patient page need it?
-- standarize search interface , buttons should be on the right, 
+- standarize search interface , buttons should be on the right, (done for client search)
 - Need to implement hamburger menu
-- note that patient on the client page should look clickable(hover over should use same thing as all others)
+- note that patient on the client page should look clickable(hover over should use same thing as all others)(done)
 - max height set for client and patient pages so that scroll only shows when info is longer than the max height
 - patient alerts should be shorter and wider
 - do we want to add more information to the client search page for each client?
-- alternate contact displays random comma if there is no name
-- standardize the sizing on client info blocks
+- alternate contact displays random comma if there is no name (done. switch order of first and last anem. no more need for coma)
+- standardize the sizing on client info blocks (done. no more blocks)
 - double check on all nulls on all places that there could be nulls
 - does the client page at the bottom need the last modified field?
-- patient page info is left aligned, client is all centered (try to make this more consistent across the app) 
+- patient page info is left aligned, client is all centered (try to make this more consistent across the app) (done. left aligned client page)
 - Also contact info displays are all centered, might need to change, if we decide all will be left aligned…
 - check alignment on all of the client basic info in the patient page
 - need to add create contact route and protect so only admin can do this
