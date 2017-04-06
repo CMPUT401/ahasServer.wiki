@@ -97,23 +97,25 @@ HTTP Status 200
 
 {
     "success": true,
-    "client": 
-        {
-        "firstName": "Justin"
-        "lastName": "Barclay"
-        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
-        "phoneNumber": "7805555555"
-        "email": "fakejustin@ualberta.ca"
-        "licos": "123456"
-        "socialAssistance": "76543"
-        "pets": "12404"
-        "alternativeContactFirstName": "John"
-        "alternativeContactLastName": "Wick"
-        "alternativeContactPhoneNumber": "17809904957"
-        "alternativeContactAddress": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
-        "notes": "His dog is super bitey"
-        "alternativeContact2ndPhone": "7804737373"
-        }
+     "client":
+          {
+          "firstName": "Justin"
+          "lastName": "Barclay"
+          "addressLine1": "116 St & 85 Ave"
+          "addressLine2": "Edmonton, AB"
+          "addressLine3": "T6G 2R3" 
+          "phoneNumber": "7805555555"
+          "email": "fakejustin@ualberta.ca"
+          "licos": "123456"
+          "socialAssistance": "76543"
+          "pets": "12404"
+          "alternativeContactFirstName": "John"
+          "alternativeContactLastName": "Wick"
+          "alternativeContactPhoneNumber": "17809904957"
+          "alternativeContactAddressLine1": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
+          "notes": "His dog is super bitey"
+          "alternativeContact2ndPhone": "7804737373"
+          }
 }
 
 #+END_SRC
@@ -135,17 +137,25 @@ HTTP Status 200
 
 {
     "success": true,
-    "client": 
-        {
-        "firstName": "Justin"
-        "lastName": "Barclay"
-        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
-        "phoneNumber": "7805555555"
-        "email": "fakejustin@ualberta.ca"
-        "licos": "123456"
-        "socialAssistance": "76543"
-        "pets": "12404"
-        }
+     "client":
+          {
+          "firstName": "Justin"
+          "lastName": "Barclay"
+          "addressLine1": "116 St & 85 Ave"
+          "addressLine2": "Edmonton, AB"
+          "addressLine3": "T6G 2R3" 
+          "phoneNumber": "7805555555"
+          "email": "fakejustin@ualberta.ca"
+          "licos": "123456"
+          "socialAssistance": "76543"
+          "pets": "12404"
+          "alternativeContactFirstName": "John"
+          "alternativeContactLastName": "Wick"
+          "alternativeContactPhoneNumber": "17809904957"
+          "alternativeContactAddressLine1": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
+          "notes": "His dog is super bitey"
+          "alternativeContact2ndPhone": "7804737373"
+          }
 }
 
 #+END_SRC
@@ -161,17 +171,25 @@ HTTP Status 200
 
 {
     "success": true,
-    "client": 
-        {
-        "firstName": "Justin"
-        "lastName": "Barclay"
-        "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3"
-        "phoneNumber": "7805555555"
-        "email": "fakejustin@ualberta.ca"
-        "licos": "123456"
-        "socialAssistance": "76543"
-        "pets": "12404"
-        }
+      "client":
+          {
+          "firstName": "Justin"
+          "lastName": "Barclay"
+          "addressLine1": "116 St & 85 Ave"
+          "addressLine2": "Edmonton, AB"
+          "addressLine3": "T6G 2R3" 
+          "phoneNumber": "7805555555"
+          "email": "fakejustin@ualberta.ca"
+          "licos": "123456"
+          "socialAssistance": "76543"
+          "pets": "12404"
+          "alternativeContactFirstName": "John"
+          "alternativeContactLastName": "Wick"
+          "alternativeContactPhoneNumber": "17809904957"
+          "alternativeContactAddressLine1": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
+          "notes": "His dog is super bitey"
+          "alternativeContact2ndPhone": "7804737373"
+          }
 }
 
 #+END_SRC
@@ -184,6 +202,48 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
+
+** PUT | Protected | '/api/client/{id}
+*** Request: 
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC javascript
+
+{
+    "success": true,
+     "client":
+          {
+          "firstName": "Justin"
+          "lastName": "Barclay"
+          "addressLine1": "116 St & 85 Ave"
+          "addressLine2": "Edmonton, AB"
+          "addressLine3": "T6G 2R3" 
+          "phoneNumber": "7805555555"
+          "email": "fakejustin@ualberta.ca"
+          "licos": "123456"
+          "socialAssistance": "76543"
+          "pets": "12404"
+          "alternativeContactFirstName": "John"
+          "alternativeContactLastName": "Wick"
+          "alternativeContactPhoneNumber": "17809904957"
+          "alternativeContactAddressLine1": "1234 Fake St & 96 Ave, Edmonton, AB T8G 2EF"
+          "notes": "His dog is super bitey"
+          "alternativeContact2ndPhone": "7804737373"
+          }
+}
+
+#+END_SRC
+
+Failure:
+HTTP Status 404
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+
 * Patients
 ** POST | Protected | '/api/patients'
 *** Request: 
@@ -858,18 +918,20 @@ HTTP Status 200
 *** Request: 
 Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
 #+BEGIN_SRC javascript
-{
-  "contact": 
-   {
-     "first_name": "Justin" 
-     "last_name": "Barclay",
-     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-     "email": "fakejustin@ualberta.ca",
-     "phone_number": "555-555-5555",
-     "fax_number": "555-555-5556",
-     "contact_type": "Veterinarian"
-   }
-}
+    {
+     "contact":
+       {
+         "first_name": "Justin"
+         "last_name": "Barclay",
+         "addressLine1": "116 St & 85 Ave",
+         "addressLine2": "Edmonton",
+         "addressLine3": "T6G 2R3",
+         "email": "fakejustin@ualberta.ca",
+         "phone_number": "555-555-5555",
+         "fax_number": "555-555-5556",
+         "contact_type": "Veterinarian"
+        }
+      }
 
 #+END_SRC
 Success:
@@ -897,16 +959,18 @@ HTTP Status 200
 #+BEGIN_SRC
 {
   "success": "true"
-  "contact": 
-   {
-     "first_name": "Justin",
-     "last_name": "Barclay"
-     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-     "email": "fakejustin@ualberta.ca",
-     "phone_number": "555-555-5555",
-     "fax_number": "555-555-5556",
-     "contact_type": "Veterinarian"
-   }
+     "contact":
+       {
+         "first_name": "Justin"
+         "last_name": "Barclay",
+         "addressLine1": "116 St & 85 Ave",
+         "addressLine2": "Edmonton",
+         "addressLine3": "T6G 2R3",
+         "email": "fakejustin@ualberta.ca",
+         "phone_number": "555-555-5555",
+         "fax_number": "555-555-5556",
+         "contact_type": "Veterinarian"
+        }
 }
 #+END_SRC
 Failure:
@@ -924,16 +988,18 @@ HTTP Status 404
 #+BEGIN_SRC
 {
   "success": "true"
-  "contact": 
-   {
-     "first_name": "Justin",
-     "last_name": "Barclay"
-     "address": "116 St & 85 Ave, Edmonton, AB T6G 2R3",
-     "email": "fakejustin@ualberta.ca",
-     "phone_number": "555-555-5555",
-     "fax_number": "555-555-5556",
-     "contact_type": "Veterinarian"
-   }
+   "contact":
+       {
+         "first_name": "Justin"
+         "last_name": "Barclay",
+         "addressLine1": "116 St & 85 Ave",
+         "addressLine2": "Edmonton",
+         "addressLine3": "T6G 2R3",
+         "email": "fakejustin@ualberta.ca",
+         "phone_number": "555-555-5555",
+         "fax_number": "555-555-5556",
+         "contact_type": "Veterinarian"
+        }
 }
 #+END_SRC
 
@@ -955,6 +1021,27 @@ HTTP Status 404
     "errors": [....] // list of errors
 }
 #+END_SRC
+
+** DELETE| Protected | '/api/contacts/{id}'
+*** Response:
+Success:
+
+HTTP Status 200
+#+BEGIN_SRC
+{
+  "success": "true"
+}
+#+END_SRC
+Failure:
+HTTP Status 404
+
+#+BEGIN_SRC
+{ 
+    "success": false,
+    "errors": [....] // list of errors
+}
+#+END_SRC
+
 
 * Images
 
