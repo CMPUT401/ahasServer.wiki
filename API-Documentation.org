@@ -916,7 +916,7 @@ HTTP Status 200
 #+END_SRC
 ** POST | Protected | '/api/contacts'
 *** Request: 
-Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory"
+Please note that contact_type must be one of the following strings "Veterinarian", "Volunteer", "Laboratory", "Technician"
 #+BEGIN_SRC javascript
     {
      "contact":
