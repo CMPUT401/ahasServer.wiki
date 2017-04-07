@@ -1298,7 +1298,7 @@ Success:
          }...]
 }
 #+END_SRC
-** DELETE | Protected | '/api/admin/users/:id'
+** DELETE | Protected | 'api/admin/users/:id'
 *** Response:
 
 HTTP Status: 200
