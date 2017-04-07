@@ -12,6 +12,7 @@ Example documentation: https://developer.github.com/v3/
 [[#contacts][Contacts]]
 
 [[#images][Images]]
+[[#admin][Admin]]
 
 * Routes
 *** All routes that are interfaced primarily through JSON should be scoped to an /api/ route.
@@ -37,12 +38,15 @@ Example:
 {
     "user": 
         { 
-            "name": "User McUser",
-            "email": "user@example.com",
-            "password": "bazfoobar",
-            "password_confirmation": "bazfoobar" 
+            "name": "string",
+            "email": "string",
+            "password": "string",
+            "password_confirmation": "string"
+            "invite_token": "string"
         }
+        
 }
+
 #+END_SRC
 
 *** Response:
@@ -63,6 +67,35 @@ HTTP Status: 5XX
     "success": "false"
     "errors": [....] // a list of errors with the request
 }
+
+#+END_SRC
+** GET | Unprotected | 'users/:token'
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{
+"success": "true",
+"user" : {
+           "id": "integer",
+           "name": "string",
+           "email": "string"
+         }
+}
+#+END_SRC
+
+Failure:
+
+HTTP Status: 404
+
+#+BEGIN_SRC javascript
+{
+    "success": false,
+    "errors": "User not found"
+}
+
 #+END_SRC
 
 ** POST | Unprotected | '/api/user_token' or '/api/login'
@@ -1145,5 +1178,142 @@ HTTP Status 200
     "picture_type": {filter}
     "date": "unix time",
    }...]
+}
+#+END_SRC
+
+* Admin
+** POST | Protected | '/api/admin/invite'
+*** Request: 
+
+#+BEGIN_SRC javascript
+
+{
+    "user": 
+        { 
+            "name": "User McUser",
+            "email": "user@example.com"
+        }
+        
+}
+
+#+END_SRC
+
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{"success": "true"}
+#+END_SRC
+
+Failure:
+
+HTTP Status: 5XX
+
+#+BEGIN_SRC javascript
+{
+    "success": "false"
+    "errors": [....] // a list of errors with the request
+}
+
+#+END_SRC
+** POST | Protected | '/api/admin/reset_password'
+*** Request: 
+
+#+BEGIN_SRC javascript
+
+{
+    "user": 
+        { 
+            "password": "strint",
+            "password_confirmation": "string"
+            "reset_token": "string"
+        }        
+}
+
+#+END_SRC
+
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{"success": "true"}
+#+END_SRC
+
+Failure:
+
+HTTP Status: 5XX
+
+#+BEGIN_SRC javascript
+{
+    "success": "false"
+    "errors": [....] // a list of errors with the request
+}
+
+#+END_SRC
+** GET | Protected | '/api/admin/users/:id'
+*** Response:
+
+HTTP Status: 201
+
+Success: 
+#+BEGIN_SRC javascript
+{
+"success": "true",
+"user" : {
+           "id": "integer",
+           "name": "string",
+           "email": "string"
+         }
+}
+#+END_SRC
+
+Failure:
+
+HTTP Status: 404
+
+#+BEGIN_SRC javascript
+{
+    "success": false,
+    "errors": "User not found"
+}
+
+#+END_SRC
+** GET | Protected | '/api/admin/users'
+*** Response:
+
+HTTP Status: 200
+
+Success: 
+#+BEGIN_SRC javascript
+{
+"success": "true",
+"users" : [{
+           "id": "integer",
+           "name": "string",
+           "email": "string"
+         }...]
+}
+#+END_SRC
+** DELETE | Protected | '/api/admin/users/:id'
+*** Response:
+
+HTTP Status: 200
+
+Success: 
+#+BEGIN_SRC javascript
+{
+"success": "true"
+}
+#+END_SRC
+
+      Errors: 
+#+BEGIN_SRC javascript
+{
+"success": "false",
+"error": "....
 }
 #+END_SRC
